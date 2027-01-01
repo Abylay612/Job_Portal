@@ -1,0 +1,186 @@
+<!doctype html><meta charset="utf-8"><title>Midterm Project | Job Portal</title><style>@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact}
+:root{--paper:#fff;--ink:#000;--secondary:#555;--rule:#c8c8c8;--tone:#f5f5f5;--sans:Inter,Arial,sans-serif;--mono:"Liberation Mono",monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:10.6pt/1.42 var(--sans);letter-spacing:-.012em;font-variant-numeric:tabular-nums}
+section{width:210mm;height:297mm;position:relative;break-after:page;padding:13mm 17mm 16mm}
+header,footer,.meta{display:flex;align-items:baseline;justify-content:space-between;letter-spacing:.13em;text-transform:uppercase;color:var(--secondary);font-size:8.1pt;font-weight:700}
+header{padding-bottom:9px;border-bottom:1.4px solid black;margin-bottom:22px}
+header span:first-child,footer span:last-child{color:black}
+footer{position:absolute;bottom:10mm;left:17mm;right:17mm;border-top:1px solid var(--rule);padding-top:8px}
+footer span:last-child{font-size:9.3pt;letter-spacing:.03em}
+h1,h2,h3{color:black;font-weight:700;text-wrap:balance;break-after:avoid}
+h1{font-size:23pt;line-height:1.1;letter-spacing:-.039em;margin:0 0 16px}
+h2{font-size:14pt;line-height:1.16;letter-spacing:-.035em;margin:18px 0 6px}
+h3{font-size:11pt;letter-spacing:-.01em}
+p{margin:7px 0 11px}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#888}
+table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:9.8pt;line-height:1.3;border-top:1.4px solid black;border-bottom:1px solid #777}
+td,th{text-align:left;vertical-align:top;padding:6px 7px}
+th{font-size:.97em;letter-spacing:-.015em;background:#eee;border-bottom:1px solid #888}
+td{border-bottom:1px solid #d2d2d2}
+tr:last-child td{border:0}
+td:first-child{font-weight:600}
+pre,code{font-family:var(--mono);letter-spacing:0}
+pre{font-size:9.7pt;line-height:1.29;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0;padding:11px 13px;background:var(--tone);border-left:1.5px solid black}
+img{display:block;width:100%;margin:11px auto}
+small,.small{font-size:9.25pt;color:#484848;line-height:1.36}
+aside{padding:12px 0;border-block:1px solid #aaa;margin:14px 0}
+aside b{margin-right:7px}
+.tight{font-size:10.15pt;line-height:1.37}
+.tight td{padding:4.5px 6px}
+.tight p{margin:6px 0}
+.tight img{width:94%}
+.compact pre{font-size:9.45pt;line-height:1.25;margin:8px 0}
+.compact h2{margin-top:14px}
+.cover{padding-top:13mm}
+.cover header{margin:0}
+.cover .intro{position:absolute;top:67mm;left:17mm;right:17mm}
+.cover h1{font-size:66pt;line-height:1.01;letter-spacing:-.052em;margin:6mm 0 5mm}
+.cover h2{font-weight:400;font-size:22pt;line-height:1.2;max-width:150mm;margin:0;letter-spacing:-.04em}
+.cover .authors{position:absolute;bottom:36mm;left:17mm;right:17mm}
+.authors .meta{padding-bottom:11px;border-bottom:1.3px solid black}
+.authors p{display:grid;grid-template-columns:44% 22% 34%;margin:0;padding:12px 0;font-size:11.2pt;border-bottom:1px solid var(--rule);align-items:baseline}
+.authors strong{letter-spacing:-.02em}
+.authors a,.authors span{font-size:10.2pt;color:#444}
+.authors a{text-align:right;text-decoration:none}
+.a3 section:nth-child(2) table:first-of-type :is(th,td):not(:first-child){text-align:right}
+.a3 section:nth-child(2) :is(td,th){padding:3.7px 5px}
+.a3 section:nth-child(2) table:last-of-type :is(td,th):nth-child(4){text-align:right;white-space:nowrap;padding-right:12px}
+.a3 section:nth-child(2) table:last-of-type td:first-child{color:#666}
+.mid section:nth-child(6) table td:nth-child(2){text-align:right;padding-right:15px}
+.mid section:nth-child(6) tr:last-child{border-top:1.5px solid #444;font-weight:700}
+.mid section:nth-child(4) img{width:95%}
+.query h2{font-size:13.1pt;margin:24px 0 8px}
+.query pre{font-size:10.2pt;line-height:1.3;margin-bottom:0;border:0;border-top:1px solid #222;padding:14px}
+.query img{margin:0 auto 10px}
+.query p{font-size:10.6pt;margin:0 0 14px}
+.query p+h2{margin-top:26px;padding-top:18px;border-top:1px solid #bbb}
+@media screen{body{background:#e8e8e8}section{margin:20px auto;background:white}}
+.query pre{line-height:1.39;font-size:10.45pt}
+.query h2{margin:25px 0 12px}
+.query p+h2{margin-top:32px;padding-top:22px}
+.query p{margin:13px 0 15px}
+.mid .query:nth-child(9) pre,.mid .query:nth-child(10) pre{font-size:11pt;padding:20px 16px;line-height:1.48}
+.mid .query:nth-child(9) p+h2,.mid .query:nth-child(10) p+h2{margin-top:40px;padding-top:32px}
+.a3 section:nth-child(11) td,.mid section:nth-child(2) td{padding:8px}
+.mid section:nth-child(5) pre{font-size:9.8pt;line-height:1.32}
+</style><body class="mid"><section class="cover"><header><span>Advanced Databases (NoSQL)</span><span>RBDNoSQL 2217</span></header><div class="intro"><div class="meta">Midterm Project</div><h1>Job Portal</h1><h2>From Data Model to Working Database</h2></div><div class="authors"><div class="meta">Team members</div><p><strong>Askarova Zeinep</strong><span>SE-2534</span><a href="https://github.com/zeynepaskar">github.com/zeynepaskar</a></p><p><strong>Abylay Opayev</strong><span>SE-2534</span><a href="https://github.com/devsome187">github.com/devsome187</a></p><p><strong>Abylay Maksutov</strong><span>SE-2508</span><a href="https://github.com/Abylay612">github.com/Abylay612</a></p></div><footer><span>Advanced Databases</span><span>Topic 11</span></footer></section><section class="tight"><header><span>MIDTERM PROJECT　 /　 01　PROJECT FRAMING</span><span>TOPIC 11</span></header><article><h1>Recruitment workflows</h1><p>The portal helps candidates find suitable vacancies and follow their applications. Recruiters use a common queue to review profiles and book interviews, while administrators maintain employer records and remove obsolete drafts.</p>
+<h2>Why this workload suits MongoDB</h2><p>The design targets 12,000 city searches per day and only about one employer rename per month. A vacancy contains its hiring location, current pay and employer label. One projected find supplies a card. A candidate’s skill list is limited to twelve labels, while submissions grow independently. An atomic stage update checks the old stage and changes only one document.</p>
+<p>Relational foreign keys would protect cross-record links more directly. Here the application must check ownership, parent existence and state. The advantage of the chosen structure is concentrated in search and bounded profile reads.</p>
+<h2>What comparable platforms show</h2><table><tr><th>Platform</th><th>Visible workflow</th><th>Implication for this model</th></tr><tr><td>LinkedIn Jobs [1]</td><td>A job seeker narrows a search using location and filters such as Easy Apply.</td><td>Filtering needs searchable job attributes. Our results combine city, mode, role, pay and employer. All applications use the portal, so we omit a separate application-channel flag.</td></tr><tr><td>Indeed [2]</td><td>The Applied tab groups previous applications and displays progress where updates are available. Off-site applications can lack status information.</td><td>A useful history needs candidate identity, job context and stage together. We store the submission stage locally and join the visible page to vacancies for current titles.</td></tr></table><p>These are inferences about screen requirements. Neither interface reveals the vendor’s storage engine or whether it duplicates fields.</p>
+<h2>What this portal does differently</h2><p>Recruiters enter a single monthly KZT amount for every published role. This makes salary comparisons explicit within the pilot. Every application is submitted internally and has a required stage. The trade-off is narrower coverage, since external application links, ranges and multi-currency offers are outside the model.</p>
+<aside><b>Scope</b>　The prototype covers the database and driver. Authentication, a web UI and calendar conflict detection remain outside scope.</aside>
+<p class="small">[1] LinkedIn Help. <i>Filter and sort job search results</i>. Accessed 1 January 2027.<br><a style="overflow-wrap:anywhere" href="https://www.linkedin.com/help/linkedin/answer/a507441/filter-and-sort-job-search-results?lang=en">https://www.linkedin.com/help/linkedin/answer/a507441/filter-and-sort-job-search-results?lang=en</a><br>[2] Indeed Help Center. <i>My Jobs: Managing Applied Jobs</i>. Accessed 1 January 2027.<br><a style="overflow-wrap:anywhere" href="https://www.indeed.com/help/job-seekers/articles/4412589551757-my-jobs-managing-applied-jobs">https://www.indeed.com/help/job-seekers/articles/4412589551757-my-jobs-managing-applied-jobs</a></p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>01</span></footer></section><section class="tight"><header><span>MIDTERM PROJECT　 /　 01　PROJECT FRAMING</span><span>TOPIC 11</span></header><article><h1>UML diagrams</h1><h2>Use case diagram</h2><img src="Use_Cases.svg"><p>Numbers identify the 12 operations ranked in Assignment 3. Each actor connects to the tasks that role performs.</p><h2>Sequence diagram for operation 1</h2><img src="Sequence.svg"><p>Solid arrows show requests. Dashed arrows show responses. One find command returns up to two cards with employer names. Opening a job separately triggers the view counter.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>02</span></footer></section><section class=""><header><span>MIDTERM PROJECT　 /　 02　FINAL MODEL</span><span>TOPIC 11</span></header><article><h1>Final Collection Relationship Diagram</h1><img src="Final_CRD.svg"><h2>Change record since Assignment 3</h2><p>The earlier ERD showed location as a separate entity. The revised ERD treats it as a composite vacancy attribute. Both the validator and Q01 already use location.city and location.mode, so no migration was needed. The five collections and four reference paths match the revised Assignment 3. No instructor feedback was supplied.</p>
+<h2>Implementation choices</h2><p>The baseline audit checks five default _id indexes and two unique indexes, on candidate email and the candidate–vacancy pair. Search, queue and calendar indexes remain proposals for the Endterm, where execution plans can be compared. The loader uses BSON ObjectIds and UTC dates throughout.</p>
+<h2>Consistency boundaries</h2><p>A company owns its current name. Vacancy documents duplicate only this name alongside the reference. A candidate’s current skills are joined when needed. Each submission stores a stage, and each interview has its own start time. Updating an interview does not automatically change the submission.</p>
+<aside>Operation 11 may temporarily leave stale names. A failed second write requires a fresh read of the company followed by another update of the matching vacancies. The verification script checks both references and copied values.</aside></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>03</span></footer></section><section class="compact tight"><header><span>MIDTERM PROJECT　 /　 03　COLLECTIONS AND SCHEMA VALIDATION</span><span>TOPIC 11</span></header><article><h1>Five strict validators</h1><p>Every property shown below is required. The object helper also rejects undeclared keys at both levels. Int32 keeps monetary units, durations and counters integral. The date rule prevents ordinary strings from entering date indexes.</p><pre>const id = {bsonType:&quot;objectId&quot;}, date = {bsonType:&quot;date&quot;};
+const str = (minLength,maxLength) =&gt; ({bsonType:&quot;string&quot;,minLength,maxLength});
+const choice = (...values) =&gt; ({bsonType:&quot;string&quot;,enum:values});
+const obj = properties =&gt; ({bsonType:&quot;object&quot;,required:Object.keys(properties),
+  additionalProperties:false,properties});
+const integer = (minimum,maximum) =&gt; ({bsonType:&quot;int&quot;,minimum,maximum});
+const nameRule = str(3,80);
+const skills = {bsonType:&quot;array&quot;,minItems:1,maxItems:12,uniqueItems:true,items:str(1,32)};
+const definitions = {
+  companies: {_id:id,name:nameRule,sector:str(2,40),createdAt:date},
+  candidates: {_id:id,name:nameRule,email:{...str(6,120),pattern:&quot;^[^@ ]+@[^@ ]+[.][a-z]+$&quot;},
+    skills,joinedAt:date},
+  vacancies: {_id:id,company:obj({_id:id,name:nameRule}),title:str(3,90),
+    location:obj({city:str(2,50),mode:choice(&quot;remote&quot;,&quot;hybrid&quot;,&quot;onsite&quot;)}),
+    monthlyKzt:integer(85000,5000000),status:choice(&quot;draft&quot;,&quot;open&quot;,&quot;closed&quot;),
+    createdAt:date,views:integer(0,2000000000)},
+  applications: {_id:id,candidateId:id,vacancyId:id,appliedAt:date,
+    stage:choice(&quot;submitted&quot;,&quot;review&quot;,&quot;interview&quot;,&quot;rejected&quot;,&quot;hired&quot;)},
+  interviews: {_id:id,applicationId:id,startsAt:date,
+    minutes:integer(15,180),channel:choice(&quot;video&quot;,&quot;office&quot;,&quot;phone&quot;)}
+};
+for (const [key,fields] of Object.entries(definitions)) {
+  db.createCollection(key,{validator:{$jsonSchema:obj(fields)},
+    validationLevel:&quot;strict&quot;,validationAction:&quot;error&quot;});
+}</pre><h2>Rejected insert</h2><pre>db.candidates.insertOne({name:&quot;Malika Sapar&quot;,email:&quot;malika@example.org&quot;,
+    joinedAt:ISODate(&quot;2026-03-12&quot;),skills:[&quot;SQL&quot;,&quot;SQL&quot;]});</pre><p>The test caught <b>121 Document failed validation</b>. The error details identified <b>uniqueItems</b>. Both strings are individually valid, but repeating SQL violates the array rule. The test fails if the insert succeeds or a different rule triggers rejection.</p><p class="small">Source files: schema/create_collections.js and schema/reject.js. See <a href="https://www.mongodb.com/docs/manual/core/schema-validation/specify-json-schema/json-schema-tips/">MongoDB, Tips for JSON Schema Validation</a> for closed objects and _id.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>04</span></footer></section><section class="tight compact"><header><span>MIDTERM PROJECT　 /　 04　DATA POPULATION AND IMPORT</span><span>TOPIC 11</span></header><article><h1>A reproducible recruitment cohort</h1><p>The JavaScript generator (seed 2217) uses fictional profiles, skewed employer and vacancy popularity, and a preference for skill matches. Applications span 4 January to 11 December 2026. Interviews follow submissions. The build imported companies with mongoimport and loaded the other four collections with insertMany after parsing Extended JSON. Four $lookup checks returned zero orphaned links before and after the demonstrations. Counts precede demo writes.</p><table><tr><th>Collection</th><th>Count</th><th>Distribution or control</th></tr><tr><td>companies</td><td>24</td><td>Six regional names × four sectors</td></tr><tr><td>vacancies</td><td>180</td><td>174 non-drafts and six drafts</td></tr><tr><td>candidates</td><td>400</td><td>20 × 20 fictional name combinations</td></tr><tr><td>applications</td><td>1,800</td><td>Median 9 per non-draft, maximum 63</td></tr><tr><td>interviews</td><td>424</td><td>252 applications with one round and 86 with two</td></tr><tr><td>Total</td><td>2,828</td><td>Recreated from the same seed</td></tr></table><h2>Interview reach and appointment volume</h2><p>338 of 1,800 applications reached an interview (18.78%). They generated 424 rounds, or 23.56 per 100 applications. The capacity model assumes 20% reach and 25 rounds per 100. The generator uses stage-dependent selection and a 24% chance of a second round. The audit counts distinct application IDs separately from appointments.</p><h2>Integrity test</h2><pre>db = db.getSiblingDB(&quot;job_portal&quot;);
+for (const [source,field,target] of [
+  [&quot;vacancies&quot;,&quot;company._id&quot;,&quot;companies&quot;],
+  [&quot;applications&quot;,&quot;candidateId&quot;,&quot;candidates&quot;],
+  [&quot;applications&quot;,&quot;vacancyId&quot;,&quot;vacancies&quot;],
+  [&quot;interviews&quot;,&quot;applicationId&quot;,&quot;applications&quot;]
+]) {
+  const broken=db[source].aggregate([
+    {$lookup:{from:target,localField:field,foreignField:&quot;_id&quot;,as:&quot;parent&quot;}},
+    {$match:{&quot;parent.0&quot;:{$exists:false}}},{$count:&quot;n&quot;}
+  ]).toArray();
+  print(source,field,&quot;orphans&quot;,broken[0]?.n??0);
+  if(broken.length) throw Error(&quot;Broken reference&quot;);
+}</pre><p>The left join keeps each source record. A missing first array element signals a missing parent. A separate comparison detects copied names that differ from the master. Neither test prevents a concurrent deletion after verification.</p>
+<h2>How to read the evidence</h2><p>The screenshots capture live mongosh results in a browser console, in file order after a fresh load. Compact JSON displays ObjectIds as hexadecimal strings.</p>
+<p class="small">The cohort is synthetic. No real personal records were used.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>05</span></footer></section><section class="query"><header><span>MIDTERM PROJECT　 /　 05　CRUD OPERATIONS</span><span>TOPIC 11</span></header><article><h1>Search and application history</h1><h2>Q01 (operation 1). Which open Astana jobs offer flexible work?</h2><pre>printjson(db.vacancies.find({
+  status:&quot;open&quot;, &quot;location.city&quot;:&quot;Astana&quot;,
+  &quot;location.mode&quot;:{$in:[&quot;remote&quot;,&quot;hybrid&quot;]}
+},{_id:0,title:1,&quot;company.name&quot;:1,monthlyKzt:1})
+.sort({createdAt:-1,_id:-1}).limit(2).toArray());</pre><img src="evidence/q01_search.png"><p>Both results meet the city and mode conditions. The projection excludes the company ID. The newest creation date wins, then the larger _id.</p><h2>Q02 (operation 2). What are Aida&#x27;s two latest application stages by job?</h2><pre>printjson(db.applications.aggregate([
+  {$match:{candidateId:ObjectId(&quot;200000000000000000000001&quot;)}},
+  {$sort:{appliedAt:-1,_id:-1}},{$limit:2},
+  {$lookup:{from:&quot;vacancies&quot;,localField:&quot;vacancyId&quot;,
+    foreignField:&quot;_id&quot;,as:&quot;job&quot;}},
+  {$unwind:&quot;$job&quot;},
+  {$project:{_id:0,title:&quot;$job.title&quot;,stage:1,employer:&quot;$job.company.name&quot;}}
+]).toArray());</pre><img src="evidence/q02_history.png"><p>Two different employers have the same role title. Sorting and limiting before the lookup restricts the join to the visible applications.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>06</span></footer></section><section class="query"><header><span>MIDTERM PROJECT　 /　 05　CRUD OPERATIONS</span><span>TOPIC 11</span></header><article><h1>Review and submission</h1><h2>Q03 (operation 3). Who is still in contention for the analyst job?</h2><pre>printjson(db.applications.aggregate([
+  {$match:{vacancyId:ObjectId(&quot;300000000000000000000001&quot;),
+    $nor:[{stage:&quot;rejected&quot;},{stage:&quot;hired&quot;}]}},
+  {$sort:{appliedAt:-1,_id:-1}},{$limit:2},
+  {$lookup:{from:&quot;candidates&quot;,localField:&quot;candidateId&quot;,
+    foreignField:&quot;_id&quot;,as:&quot;person&quot;}},
+  {$unwind:&quot;$person&quot;},
+  {$project:{_id:0,name:&quot;$person.name&quot;,skills:&quot;$person.skills&quot;,stage:1}}
+]).toArray());</pre><img src="evidence/q03_review.png"><p>The negative filter excludes terminal stages. The projection reveals the skills needed for review and omits contact details.</p><h2>Q04 (operation 4). Can Damir Aman apply for the open analyst role?</h2><pre>printjson(db.applications.insertOne({
+  _id:ObjectId(&quot;410000000000000000000001&quot;),
+  candidateId:ObjectId(&quot;200000000000000000000400&quot;),
+  vacancyId:ObjectId(&quot;300000000000000000000001&quot;),
+  appliedAt:ISODate(&quot;2026-12-20T09:00:00Z&quot;),stage:&quot;submitted&quot;
+},{writeConcern:{w:&quot;majority&quot;,j:true}}));</pre><img src="evidence/q04_apply.png"><p>The chosen pair is absent in the seed. A second submission is blocked by the unique index. Production must also verify identity and vacancy availability.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>07</span></footer></section><section class="query"><header><span>MIDTERM PROJECT　 /　 05　CRUD OPERATIONS</span><span>TOPIC 11</span></header><article><h1>Interview scheduling and stage control</h1><h2>Q05 (operation 6). Can we book two follow-up rounds for Aida?</h2><pre>printjson(db.interviews.insertMany([21,23].map(day=&gt;({
+  _id:ObjectId(&quot;5100000000000000000000&quot;+day),
+  applicationId:ObjectId(&quot;400000000000000000000001&quot;),
+  startsAt:new Date(Date.UTC(2026,11,day,10)),
+  minutes:45,channel:&quot;video&quot;
+})),{writeConcern:{w:&quot;majority&quot;,j:true}}));</pre><img src="evidence/q05_schedule.png"><p>The parent already has an interview stage. Both follow-ups were inserted. A batch may partly succeed, so retry only missing rounds by ID.</p><h2>Q06 (operation 5). Can the recruiter move this submission into review?</h2><pre>printjson(db.applications.updateOne({
+  _id:ObjectId(&quot;400000000000000000000002&quot;),stage:&quot;submitted&quot;
+},{$set:{stage:&quot;review&quot;}},{writeConcern:{w:&quot;majority&quot;,j:true}}));</pre><img src="evidence/q06_stage.png"><p>The filter checks the previous state. One document changed. A repeated command matches zero documents, preventing a stale transition.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>08</span></footer></section><section class="query"><header><span>MIDTERM PROJECT　 /　 05　CRUD OPERATIONS</span><span>TOPIC 11</span></header><article><h1>Engagement and draft removal</h1><h2>Q07 (operation 7). Can we count one detail view of an open vacancy?</h2><pre>printjson(db.vacancies.updateOne({
+  _id:ObjectId(&quot;300000000000000000000001&quot;),status:&quot;open&quot;
+},{$inc:{views:Int32(1)}}));</pre><img src="evidence/q07_views.png"><p>The increment changed one open vacancy. Atomicity prevents lost increments. A replay can still count an event twice.</p><h2>Q08 (operation 10). Can an admin remove this abandoned draft?</h2><pre>printjson(db.vacancies.deleteOne({
+  _id:ObjectId(&quot;300000000000000000000180&quot;),status:&quot;draft&quot;,
+  createdAt:{$lte:ISODate(&quot;2026-12-01&quot;)}
+},{writeConcern:{w:&quot;majority&quot;,j:true}}));</pre><img src="evidence/q08_cleanup.png"><p>The targeted draft has no seeded applications. The date and state predicates protect live vacancies. The delete removes exactly one record.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>09</span></footer></section><section class="query"><header><span>MIDTERM PROJECT　 /　 05　CRUD OPERATIONS</span><span>TOPIC 11</span></header><article><h1>Employer corrections and pay filters</h1><h2>Q09 (operation 11). How do we propagate a verified employer rename?</h2><pre>const key=ObjectId(&quot;100000000000000000000001&quot;);
+const label=&quot;Steppe Digital Systems&quot;;
+const wc={writeConcern:{w:&quot;majority&quot;,j:true}};
+const master=db.companies.updateOne({_id:key},{$set:{name:label}},wc);
+if(master.matchedCount!==1) throw Error(&quot;Missing company&quot;);
+const copies=db.vacancies.updateMany({&quot;company._id&quot;:key},
+  {$set:{&quot;company.name&quot;:label}},wc);
+printjson({master:master.matchedCount,refreshed:copies.modifiedCount});</pre><img src="evidence/q09_rename.png"><p>The master matched once and 42 names changed. If propagation fails, reread the current name, reapply it to every matching vacancy and run the drift check.</p><h2>Q10 (operation 8). Which open non-office roles fit a salary band?</h2><pre>printjson(db.vacancies.find({$and:[
+  {status:{$ne:&quot;closed&quot;}},{status:{$not:{$eq:&quot;draft&quot;}}},
+  {$or:[{&quot;location.mode&quot;:&quot;hybrid&quot;},{&quot;location.mode&quot;:&quot;remote&quot;}]},
+  {monthlyKzt:{$gt:500000,$lte:950000}}
+]},{_id:0,title:1,monthlyKzt:1,&quot;location.mode&quot;:1})
+.sort({monthlyKzt:-1,_id:1}).limit(2).toArray());</pre><img src="evidence/q10_salary.png"><p>The band excludes 500,000 and includes 950,000. The two state exclusions leave only open records under the current enum. Equality would be simpler in production.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>10</span></footer></section><section class="tight compact"><header><span>MIDTERM PROJECT　 /　 05　APPLICATION INTEGRATION</span><span>TOPIC 11</span></header><article><h1>Driver execution and reproducibility</h1><p>The Node.js program reads MONGODB_URI from the environment. It runs Q01 and Q07 as independent business actions, verifies one changed record and closes its client in a finally block. The demonstration uses a known detail ID, independent of the search card projection.</p><pre>const {MongoClient,ObjectId,Int32}=require(&quot;mongodb&quot;);
+async function main(){
+  if(!process.env.MONGODB_URI) throw Error(&quot;Set MONGODB_URI&quot;);
+  const client=new MongoClient(process.env.MONGODB_URI);
+  try {
+    await client.connect();
+    const jobs=client.db(&quot;job_portal&quot;).collection(&quot;vacancies&quot;);
+    // Q01, operation 1
+    const cards=await jobs.find({status:&quot;open&quot;,&quot;location.city&quot;:&quot;Astana&quot;,
+      &quot;location.mode&quot;:{$in:[&quot;remote&quot;,&quot;hybrid&quot;]}},
+      {projection:{_id:0,title:1,&quot;company.name&quot;:1,monthlyKzt:1}})
+      .sort({createdAt:-1,_id:-1}).limit(2).toArray();
+    if(!cards.length) throw Error(&quot;Expected a matching card&quot;);
+    console.log(cards);
+    // Q07, operation 7. Separate simulated detail event with a known ID.
+    const result=await jobs.updateOne({_id:new ObjectId(&quot;300000000000000000000001&quot;),
+      status:&quot;open&quot;},{$inc:{views:new Int32(1)}});
+    if(result.modifiedCount!==1) throw Error(&quot;Expected one view&quot;);
+    console.log(&quot;Views incremented&quot;,result.modifiedCount);
+  } finally { await client.close(); }
+}
+main().catch(e=&gt;{console.error(e.name,e.code);process.exitCode=1;});</pre><h2>Observed run</h2><p>After Q09, the driver returned QA Engineer at Steppe Learning and Cloud Engineer at Steppe Digital Systems. It printed “Views incremented 1”. The final reference and copied-name checks passed. A drop of the disposable database followed by a clean build restored the original five counts.</p>
+<h2>Test environment and limitations</h2><p>MongoDB Community 8.0.12 ran as a local standalone with TCP only. The sandbox lacks Linux CPU topology information, so the test copy of the server read the available CPU range from a local file instead. The repository uses standard MongoDB commands. No Atlas, replica failover, throughput or latency test was performed. A standalone majority is a single node.</p><h2>AI usage and individual contributions</h2><p>OpenAI ChatGPT (Codex) drafted the reports, diagrams and code and ran the local tests. The AI-assisted review corrected the location model, separated interview reach from round volume and added an audit of stored data and indexes.</p><p><b>Individual record.</b> Askarova Zeinep, Abylay Opayev and Abylay Maksutov are listed as team members. No individual code changes, written revisions or test runs were documented for any of the three. The reported checks are automated runs. Presentation roles do not establish authorship.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>11</span></footer></section></body>

@@ -1,0 +1,3962 @@
+[
+  {
+    "_id": {
+      "$oid": "300000000000000000000001"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 850000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "views": 868
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000002"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000014"
+      },
+      "name": "Ishim Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-23T00:00:00.000Z"
+    },
+    "views": 195
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000003"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-27T00:00:00.000Z"
+    },
+    "views": 3431
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000004"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-11T00:00:00.000Z"
+    },
+    "views": 3294
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000005"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-18T00:00:00.000Z"
+    },
+    "views": 530
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000006"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000021"
+      },
+      "name": "Caspian Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1050000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-14T00:00:00.000Z"
+    },
+    "views": 954
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000007"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 800000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "views": 1281
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000008"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-20T00:00:00.000Z"
+    },
+    "views": 1059
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000009"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 750000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-26T00:00:00.000Z"
+    },
+    "views": 101
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000010"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000013"
+      },
+      "name": "Ishim Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1100000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-10T00:00:00.000Z"
+    },
+    "views": 1982
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000011"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 850000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-08-19T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000012"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-10T00:00:00.000Z"
+    },
+    "views": 181
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000013"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000015"
+      },
+      "name": "Ishim Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-24T00:00:00.000Z"
+    },
+    "views": 942
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000014"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 350000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-03T00:00:00.000Z"
+    },
+    "views": 516
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000015"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 500000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-18T00:00:00.000Z"
+    },
+    "views": 2643
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000016"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1100000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-30T00:00:00.000Z"
+    },
+    "views": 2145
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000017"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-25T00:00:00.000Z"
+    },
+    "views": 2981
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000018"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-14T00:00:00.000Z"
+    },
+    "views": 1975
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000019"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000017"
+      },
+      "name": "Saryarka Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-06T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000020"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-05T00:00:00.000Z"
+    },
+    "views": 102
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000021"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-12T00:00:00.000Z"
+    },
+    "views": 2294
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000022"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000017"
+      },
+      "name": "Saryarka Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-10T00:00:00.000Z"
+    },
+    "views": 945
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000023"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-19T00:00:00.000Z"
+    },
+    "views": 134
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000024"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 1050000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-22T00:00:00.000Z"
+    },
+    "views": 1823
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000025"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-18T00:00:00.000Z"
+    },
+    "views": 4065
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000026"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "views": 497
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000027"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-29T00:00:00.000Z"
+    },
+    "views": 156
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000028"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 750000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-03T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000029"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1050000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-15T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000030"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-07T00:00:00.000Z"
+    },
+    "views": 102
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000031"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000020"
+      },
+      "name": "Saryarka Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-18T00:00:00.000Z"
+    },
+    "views": 2040
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000032"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-31T00:00:00.000Z"
+    },
+    "views": 1450
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000033"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 450000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-03T00:00:00.000Z"
+    },
+    "views": 2187
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000034"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000013"
+      },
+      "name": "Ishim Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 900000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "views": 127
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000035"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000017"
+      },
+      "name": "Saryarka Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-16T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000036"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 800000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-21T00:00:00.000Z"
+    },
+    "views": 132
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000037"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-18T00:00:00.000Z"
+    },
+    "views": 195
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000038"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-11T00:00:00.000Z"
+    },
+    "views": 126
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000039"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-14T00:00:00.000Z"
+    },
+    "views": 826
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000040"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 750000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-12T00:00:00.000Z"
+    },
+    "views": 1073
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000041"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-02T00:00:00.000Z"
+    },
+    "views": 184
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000042"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 300000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-08-27T00:00:00.000Z"
+    },
+    "views": 115
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000043"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1200000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-10T00:00:00.000Z"
+    },
+    "views": 4748
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000044"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-03T00:00:00.000Z"
+    },
+    "views": 3691
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000045"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-24T00:00:00.000Z"
+    },
+    "views": 797
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000046"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-26T00:00:00.000Z"
+    },
+    "views": 1871
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000047"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-02T00:00:00.000Z"
+    },
+    "views": 4526
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000048"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-03T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000049"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-27T00:00:00.000Z"
+    },
+    "views": 113
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000050"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-17T00:00:00.000Z"
+    },
+    "views": 101
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000051"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1100000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-16T00:00:00.000Z"
+    },
+    "views": 112
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000052"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1200000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-08T00:00:00.000Z"
+    },
+    "views": 213
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000053"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-04T00:00:00.000Z"
+    },
+    "views": 130
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000054"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-05T00:00:00.000Z"
+    },
+    "views": 4293
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000055"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 750000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-16T00:00:00.000Z"
+    },
+    "views": 4358
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000056"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1000000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "views": 1011
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000057"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000018"
+      },
+      "name": "Saryarka Ledger"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1200000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-08T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000058"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1150000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-25T00:00:00.000Z"
+    },
+    "views": 3390
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000059"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-28T00:00:00.000Z"
+    },
+    "views": 101
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000060"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 750000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-15T00:00:00.000Z"
+    },
+    "views": 4546
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000061"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1050000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-20T00:00:00.000Z"
+    },
+    "views": 114
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000062"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-14T00:00:00.000Z"
+    },
+    "views": 149
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000063"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000021"
+      },
+      "name": "Caspian Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-14T00:00:00.000Z"
+    },
+    "views": 102
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000064"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 750000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-08T00:00:00.000Z"
+    },
+    "views": 3032
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000065"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000008"
+      },
+      "name": "Altai Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 700000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-04T00:00:00.000Z"
+    },
+    "views": 1235
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000066"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-27T00:00:00.000Z"
+    },
+    "views": 600
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000067"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-22T00:00:00.000Z"
+    },
+    "views": 112
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000068"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1000000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-18T00:00:00.000Z"
+    },
+    "views": 2870
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000069"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-17T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000070"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000015"
+      },
+      "name": "Ishim Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 600000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-08-25T00:00:00.000Z"
+    },
+    "views": 1058
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000071"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 500000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-26T00:00:00.000Z"
+    },
+    "views": 2638
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000072"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-23T00:00:00.000Z"
+    },
+    "views": 3871
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000073"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000011"
+      },
+      "name": "Aral Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 850000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-03T00:00:00.000Z"
+    },
+    "views": 4445
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000074"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-09T00:00:00.000Z"
+    },
+    "views": 229
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000075"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-08T00:00:00.000Z"
+    },
+    "views": 1874
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000076"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-04T00:00:00.000Z"
+    },
+    "views": 1243
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000077"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000023"
+      },
+      "name": "Caspian Freight"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 900000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-12T00:00:00.000Z"
+    },
+    "views": 206
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000078"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1150000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "views": 1071
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000079"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 300000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-12T00:00:00.000Z"
+    },
+    "views": 1492
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000080"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1000000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-13T00:00:00.000Z"
+    },
+    "views": 113
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000081"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1000000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "views": 1016
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000082"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 550000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "views": 110
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000083"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 850000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-04T00:00:00.000Z"
+    },
+    "views": 233
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000084"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 1000000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-29T00:00:00.000Z"
+    },
+    "views": 1632
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000085"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-08-19T00:00:00.000Z"
+    },
+    "views": 787
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000086"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 600000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-18T00:00:00.000Z"
+    },
+    "views": 3467
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000087"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000011"
+      },
+      "name": "Aral Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-28T00:00:00.000Z"
+    },
+    "views": 464
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000088"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-14T00:00:00.000Z"
+    },
+    "views": 2312
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000089"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-03T00:00:00.000Z"
+    },
+    "views": 1288
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000090"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1050000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-30T00:00:00.000Z"
+    },
+    "views": 1754
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000091"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 900000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-28T00:00:00.000Z"
+    },
+    "views": 2086
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000092"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 500000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "views": 1384
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000093"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1200000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-17T00:00:00.000Z"
+    },
+    "views": 1039
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000094"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-12T00:00:00.000Z"
+    },
+    "views": 4528
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000095"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000011"
+      },
+      "name": "Aral Freight"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-07T00:00:00.000Z"
+    },
+    "views": 244
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000096"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-07T00:00:00.000Z"
+    },
+    "views": 1834
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000097"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-11T00:00:00.000Z"
+    },
+    "views": 122
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000098"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-19T00:00:00.000Z"
+    },
+    "views": 439
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000099"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-15T00:00:00.000Z"
+    },
+    "views": 472
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000100"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1050000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-09T00:00:00.000Z"
+    },
+    "views": 103
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000101"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000017"
+      },
+      "name": "Saryarka Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1200000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-12T00:00:00.000Z"
+    },
+    "views": 2105
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000102"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "views": 2899
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000103"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-05T00:00:00.000Z"
+    },
+    "views": 122
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000104"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-27T00:00:00.000Z"
+    },
+    "views": 118
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000105"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-08-27T00:00:00.000Z"
+    },
+    "views": 213
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000106"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000018"
+      },
+      "name": "Saryarka Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-12T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000107"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 500000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-02T00:00:00.000Z"
+    },
+    "views": 533
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000108"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-10T00:00:00.000Z"
+    },
+    "views": 166
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000109"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 550000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-14T00:00:00.000Z"
+    },
+    "views": 4353
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000110"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1000000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-12T00:00:00.000Z"
+    },
+    "views": 1506
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000111"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "views": 1427
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000112"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-25T00:00:00.000Z"
+    },
+    "views": 220
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000113"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 500000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-04T00:00:00.000Z"
+    },
+    "views": 247
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000114"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 600000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-04T00:00:00.000Z"
+    },
+    "views": 270
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000115"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-10T00:00:00.000Z"
+    },
+    "views": 2756
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000116"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-23T00:00:00.000Z"
+    },
+    "views": 1585
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000117"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000015"
+      },
+      "name": "Ishim Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 850000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-22T00:00:00.000Z"
+    },
+    "views": 4680
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000118"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000021"
+      },
+      "name": "Caspian Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-29T00:00:00.000Z"
+    },
+    "views": 827
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000119"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 500000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-12T00:00:00.000Z"
+    },
+    "views": 455
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000120"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1100000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-23T00:00:00.000Z"
+    },
+    "views": 4820
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000121"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000018"
+      },
+      "name": "Saryarka Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-14T00:00:00.000Z"
+    },
+    "views": 4847
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000122"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000005"
+      },
+      "name": "Altai Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 950000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "views": 3049
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000123"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000020"
+      },
+      "name": "Saryarka Learning"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-01T00:00:00.000Z"
+    },
+    "views": 1403
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000124"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 450000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-09T00:00:00.000Z"
+    },
+    "views": 4743
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000125"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 900000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "views": 1145
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000126"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 900000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-14T00:00:00.000Z"
+    },
+    "views": 103
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000127"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-26T00:00:00.000Z"
+    },
+    "views": 257
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000128"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "views": 697
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000129"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-07-23T00:00:00.000Z"
+    },
+    "views": 1726
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000130"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1050000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-13T00:00:00.000Z"
+    },
+    "views": 801
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000131"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000020"
+      },
+      "name": "Saryarka Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 850000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "views": 249
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000132"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-06T00:00:00.000Z"
+    },
+    "views": 641
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000133"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 650000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-09T00:00:00.000Z"
+    },
+    "views": 2537
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000134"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "views": 158
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000135"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000003"
+      },
+      "name": "Steppe Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 700000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "views": 1008
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000136"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "views": 105
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000137"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000013"
+      },
+      "name": "Ishim Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-04-20T00:00:00.000Z"
+    },
+    "views": 1007
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000138"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 500000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "views": 406
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000139"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000023"
+      },
+      "name": "Caspian Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-11T00:00:00.000Z"
+    },
+    "views": 1592
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000140"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-14T00:00:00.000Z"
+    },
+    "views": 3201
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000141"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-24T00:00:00.000Z"
+    },
+    "views": 4223
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000142"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000021"
+      },
+      "name": "Caspian Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "remote"
+    },
+    "monthlyKzt": 950000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "views": 2661
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000143"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1050000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-01T00:00:00.000Z"
+    },
+    "views": 4457
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000144"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "remote"
+    },
+    "monthlyKzt": 300000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-25T00:00:00.000Z"
+    },
+    "views": 2941
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000145"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000016"
+      },
+      "name": "Ishim Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1150000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-01T00:00:00.000Z"
+    },
+    "views": 2294
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000146"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-30T00:00:00.000Z"
+    },
+    "views": 229
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000147"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1050000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "views": 174
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000148"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 850000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-05T00:00:00.000Z"
+    },
+    "views": 3895
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000149"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 300000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-28T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000150"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "views": 249
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000151"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000023"
+      },
+      "name": "Caspian Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 650000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "views": 100
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000152"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000010"
+      },
+      "name": "Aral Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Astana",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 450000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-07T00:00:00.000Z"
+    },
+    "views": 128
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000153"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000011"
+      },
+      "name": "Aral Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 300000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-08T00:00:00.000Z"
+    },
+    "views": 1152
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000154"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 400000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-17T00:00:00.000Z"
+    },
+    "views": 833
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000155"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 750000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-09T00:00:00.000Z"
+    },
+    "views": 382
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000156"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000009"
+      },
+      "name": "Aral Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-05-28T00:00:00.000Z"
+    },
+    "views": 158
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000157"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000007"
+      },
+      "name": "Altai Freight"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 700000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-03T00:00:00.000Z"
+    },
+    "views": 1890
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000158"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000004"
+      },
+      "name": "Steppe Learning"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1100000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "views": 878
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000159"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 500000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-06T00:00:00.000Z"
+    },
+    "views": 187
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000160"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000012"
+      },
+      "name": "Aral Learning"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 450000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-10-22T00:00:00.000Z"
+    },
+    "views": 1837
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000161"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 900000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-02-16T00:00:00.000Z"
+    },
+    "views": 2115
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000162"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1000000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-17T00:00:00.000Z"
+    },
+    "views": 1030
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000163"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Karaganda",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 550000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "views": 649
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000164"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 1250000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-27T00:00:00.000Z"
+    },
+    "views": 2646
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000165"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-06-20T00:00:00.000Z"
+    },
+    "views": 2020
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000166"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000011"
+      },
+      "name": "Aral Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 600000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "views": 253
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000167"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000008"
+      },
+      "name": "Altai Learning"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 350000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-30T00:00:00.000Z"
+    },
+    "views": 167
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000168"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 550000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-18T00:00:00.000Z"
+    },
+    "views": 2810
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000169"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000024"
+      },
+      "name": "Caspian Learning"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 900000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "views": 488
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000170"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000002"
+      },
+      "name": "Steppe Ledger"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 950000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-30T00:00:00.000Z"
+    },
+    "views": 2186
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000171"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000006"
+      },
+      "name": "Altai Ledger"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 900000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-01-25T00:00:00.000Z"
+    },
+    "views": 115
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000172"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 800000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-03-21T00:00:00.000Z"
+    },
+    "views": 2949
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000173"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Almaty",
+      "mode": "remote"
+    },
+    "monthlyKzt": 650000,
+    "status": "closed",
+    "createdAt": {
+      "$date": "2026-08-09T00:00:00.000Z"
+    },
+    "views": 3449
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000174"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000021"
+      },
+      "name": "Caspian Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1100000,
+    "status": "open",
+    "createdAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "views": 113
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000175"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Data Analyst",
+    "location": {
+      "city": "Astana",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 800000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-03-12T00:00:00.000Z"
+    },
+    "views": 0
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000176"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000019"
+      },
+      "name": "Saryarka Freight"
+    },
+    "title": "Backend Developer",
+    "location": {
+      "city": "Shymkent",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1250000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-01-29T00:00:00.000Z"
+    },
+    "views": 0
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000177"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000022"
+      },
+      "name": "Caspian Ledger"
+    },
+    "title": "Product Designer",
+    "location": {
+      "city": "Almaty",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 1250000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-05-09T00:00:00.000Z"
+    },
+    "views": 0
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000178"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000017"
+      },
+      "name": "Saryarka Systems"
+    },
+    "title": "QA Engineer",
+    "location": {
+      "city": "Karaganda",
+      "mode": "hybrid"
+    },
+    "monthlyKzt": 550000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-01-06T00:00:00.000Z"
+    },
+    "views": 0
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000179"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000014"
+      },
+      "name": "Ishim Ledger"
+    },
+    "title": "Cloud Engineer",
+    "location": {
+      "city": "Astana",
+      "mode": "remote"
+    },
+    "monthlyKzt": 1200000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-04-02T00:00:00.000Z"
+    },
+    "views": 0
+  },
+  {
+    "_id": {
+      "$oid": "300000000000000000000180"
+    },
+    "company": {
+      "_id": {
+        "$oid": "100000000000000000000001"
+      },
+      "name": "Steppe Systems"
+    },
+    "title": "Accountant",
+    "location": {
+      "city": "Almaty",
+      "mode": "onsite"
+    },
+    "monthlyKzt": 400000,
+    "status": "draft",
+    "createdAt": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "views": 0
+  }
+]

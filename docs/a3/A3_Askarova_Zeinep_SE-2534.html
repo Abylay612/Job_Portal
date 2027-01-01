@@ -1,0 +1,177 @@
+<!doctype html><meta charset="utf-8"><title>Assignment 3 | Job Portal</title><style>@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact}
+:root{--paper:#fff;--ink:#000;--secondary:#555;--rule:#c8c8c8;--tone:#f5f5f5;--sans:Inter,Arial,sans-serif;--mono:"Liberation Mono",monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:10.6pt/1.42 var(--sans);letter-spacing:-.012em;font-variant-numeric:tabular-nums}
+section{width:210mm;height:297mm;position:relative;break-after:page;padding:13mm 17mm 16mm}
+header,footer,.meta{display:flex;align-items:baseline;justify-content:space-between;letter-spacing:.13em;text-transform:uppercase;color:var(--secondary);font-size:8.1pt;font-weight:700}
+header{padding-bottom:9px;border-bottom:1.4px solid black;margin-bottom:22px}
+header span:first-child,footer span:last-child{color:black}
+footer{position:absolute;bottom:10mm;left:17mm;right:17mm;border-top:1px solid var(--rule);padding-top:8px}
+footer span:last-child{font-size:9.3pt;letter-spacing:.03em}
+h1,h2,h3{color:black;font-weight:700;text-wrap:balance;break-after:avoid}
+h1{font-size:23pt;line-height:1.1;letter-spacing:-.039em;margin:0 0 16px}
+h2{font-size:14pt;line-height:1.16;letter-spacing:-.035em;margin:18px 0 6px}
+h3{font-size:11pt;letter-spacing:-.01em}
+p{margin:7px 0 11px}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#888}
+table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:9.8pt;line-height:1.3;border-top:1.4px solid black;border-bottom:1px solid #777}
+td,th{text-align:left;vertical-align:top;padding:6px 7px}
+th{font-size:.97em;letter-spacing:-.015em;background:#eee;border-bottom:1px solid #888}
+td{border-bottom:1px solid #d2d2d2}
+tr:last-child td{border:0}
+td:first-child{font-weight:600}
+pre,code{font-family:var(--mono);letter-spacing:0}
+pre{font-size:9.7pt;line-height:1.29;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0;padding:11px 13px;background:var(--tone);border-left:1.5px solid black}
+img{display:block;width:100%;margin:11px auto}
+small,.small{font-size:9.25pt;color:#484848;line-height:1.36}
+aside{padding:12px 0;border-block:1px solid #aaa;margin:14px 0}
+aside b{margin-right:7px}
+.tight{font-size:10.15pt;line-height:1.37}
+.tight td{padding:4.5px 6px}
+.tight p{margin:6px 0}
+.tight img{width:94%}
+.compact pre{font-size:9.45pt;line-height:1.25;margin:8px 0}
+.compact h2{margin-top:14px}
+.cover{padding-top:13mm}
+.cover header{margin:0}
+.cover .intro{position:absolute;top:67mm;left:17mm;right:17mm}
+.cover h1{font-size:66pt;line-height:1.01;letter-spacing:-.052em;margin:6mm 0 5mm}
+.cover h2{font-weight:400;font-size:22pt;line-height:1.2;max-width:150mm;margin:0;letter-spacing:-.04em}
+.cover .authors{position:absolute;bottom:36mm;left:17mm;right:17mm}
+.authors .meta{padding-bottom:11px;border-bottom:1.3px solid black}
+.authors p{display:grid;grid-template-columns:44% 22% 34%;margin:0;padding:12px 0;font-size:11.2pt;border-bottom:1px solid var(--rule);align-items:baseline}
+.authors strong{letter-spacing:-.02em}
+.authors a,.authors span{font-size:10.2pt;color:#444}
+.authors a{text-align:right;text-decoration:none}
+.a3 section:nth-child(2) table:first-of-type :is(th,td):not(:first-child){text-align:right}
+.a3 section:nth-child(2) :is(td,th){padding:3.7px 5px}
+.a3 section:nth-child(2) table:last-of-type :is(td,th):nth-child(4){text-align:right;white-space:nowrap;padding-right:12px}
+.a3 section:nth-child(2) table:last-of-type td:first-child{color:#666}
+.mid section:nth-child(6) table td:nth-child(2){text-align:right;padding-right:15px}
+.mid section:nth-child(6) tr:last-child{border-top:1.5px solid #444;font-weight:700}
+.mid section:nth-child(4) img{width:95%}
+.query h2{font-size:13.1pt;margin:24px 0 8px}
+.query pre{font-size:10.2pt;line-height:1.3;margin-bottom:0;border:0;border-top:1px solid #222;padding:14px}
+.query img{margin:0 auto 10px}
+.query p{font-size:10.6pt;margin:0 0 14px}
+.query p+h2{margin-top:26px;padding-top:18px;border-top:1px solid #bbb}
+@media screen{body{background:#e8e8e8}section{margin:20px auto;background:white}}
+.query pre{line-height:1.39;font-size:10.45pt}
+.query h2{margin:25px 0 12px}
+.query p+h2{margin-top:32px;padding-top:22px}
+.query p{margin:13px 0 15px}
+.mid .query:nth-child(9) pre,.mid .query:nth-child(10) pre{font-size:11pt;padding:20px 16px;line-height:1.48}
+.mid .query:nth-child(9) p+h2,.mid .query:nth-child(10) p+h2{margin-top:40px;padding-top:32px}
+.a3 section:nth-child(11) td,.mid section:nth-child(2) td{padding:8px}
+.mid section:nth-child(5) pre{font-size:9.8pt;line-height:1.32}
+</style><body class="a3"><section class="cover"><header><span>Advanced Databases (NoSQL)</span><span>RBDNoSQL 2217</span></header><div class="intro"><div class="meta">Assignment 3</div><h1>Job Portal</h1><h2>Data Modeling<br>How to Think in Documents</h2></div><div class="authors"><div class="meta">Team members</div><p><strong>Askarova Zeinep</strong><span>SE-2534</span><a href="https://github.com/zeynepaskar">github.com/zeynepaskar</a></p><p><strong>Abylay Opayev</strong><span>SE-2534</span><a href="https://github.com/devsome187">github.com/devsome187</a></p><p><strong>Abylay Maksutov</strong><span>SE-2508</span><a href="https://github.com/Abylay612">github.com/Abylay612</a></p></div><footer><span>Advanced Databases</span><span>Topic 11</span></footer></section><section class="tight"><header><span>ASSIGNMENT 3　 /　 STEP 1</span><span>TOPIC 11</span></header><article><h1>Evaluate the application workload</h1><p>Candidates browse jobs, apply and check decisions. Recruiters publish vacancies, compare applicants and schedule interviews. Administrators correct employer records and remove abandoned drafts. The portal depends on responsive discovery and a trustworthy submission record.</p>
+<h2>Capacity assumptions</h2><p>Assume 200 employers, six postings each and 10,000 candidates (50 per employer). Each posting attracts 25 applications. If 20% reach interview and a quarter of those have a second round, each application generates 0.25 rounds on average. Add 100 employers per year plus 30 candidates and five postings daily, with no removals.</p><table><tr><th>Entity</th><th>Today</th><th>After 365 days</th><th>BSON bytes¹</th><th>Annual increment</th></tr><tr><td>Companies</td><td>200</td><td>300</td><td>87</td><td>100</td></tr><tr><td>Vacancies</td><td>1,200</td><td>3,025</td><td>217</td><td>1,825</td></tr><tr><td>Candidates</td><td>10,000</td><td>20,950</td><td>152</td><td>10,950</td></tr><tr><td>Applications</td><td>30,000</td><td>75,625</td><td>109</td><td>45,625</td></tr><tr><td>Interviews</td><td>7,500</td><td>18,906</td><td>99</td><td>11,406</td></tr></table><p class="small">¹ Mean BSON bytes rounded to integers. Round counts use the nearest whole number. Counts × bytes give about 5.81 MB today and 13.98 MB after one year, before indexes, compression, replication or backups. CV files are outside scope.</p>
+<h2>Operations ranked by business impact</h2><table><tr><th>#</th><th>Action</th><th>Type</th><th>Per day</th><th>Target or guarantee</th></tr><tr><td>1</td><td>Find newest flexible jobs in a city</td><td>Read</td><td>12,000</td><td>p95 &lt;100 ms, current open listings</td></tr><tr><td>2</td><td>Track recent applications</td><td>Read</td><td>1,500</td><td>p95 &lt;150 ms, latest stage</td></tr><tr><td>3</td><td>Review candidates for one job</td><td>Read</td><td>600</td><td>p95 &lt;200 ms, current profiles</td></tr><tr><td>4</td><td>Submit an application</td><td>Write</td><td>125</td><td>Durable, unique per pair</td></tr><tr><td>5</td><td>Advance a submission</td><td>Write</td><td>100</td><td>Durable, check prior stage</td></tr><tr><td>6</td><td>Book interview rounds</td><td>Write</td><td>≈31 slots</td><td>Durable, verify application</td></tr><tr><td>7</td><td>Count a vacancy detail view</td><td>Write</td><td>3,000</td><td>Atomic, occasional loss tolerable</td></tr><tr><td>8</td><td>Filter flexible jobs by salary</td><td>Read</td><td>900</td><td>p95 &lt;200 ms, current pay</td></tr><tr><td>9</td><td>Publish a vacancy</td><td>Write</td><td>5</td><td>Durable, validate employer</td></tr><tr><td>10</td><td>Remove a stale draft</td><td>Write</td><td>2</td><td>Durable, confirm draft state</td></tr><tr><td>11</td><td>Correct an employer name</td><td>Write</td><td>1/30</td><td>Durable, reconcile in 1 hour</td></tr><tr><td>12</td><td>Inspect one job’s view total</td><td>Read</td><td>60</td><td>p95 &lt;100 ms, approximate</td></tr></table><p>Assume 1,500 daily visitors each run eight searches and one status check. Of searches, 25% lead to views and 7.5% to salary filters. Sixty recruiters open ten queues each. Five listings × 25 submissions imply 125 writes, 80% reviewed. Each recruiter checks one total. Admin rates are estimates. Durable writes target journaled majority acknowledgement on a replica set. Targets are estimates.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>01</span></footer></section><section class="tight"><header><span>ASSIGNMENT 3　 /　 STEP 2</span><span>TOPIC 11</span></header><article><h1>Map entities and relationships</h1><img src="ERD.svg"><p class="small">Figure 1. Conceptual ERD. Each child has one parent on each indicated edge. Zero to many includes new parents without children. Skill labels are candidate attributes.</p>
+<h2>Company publishes vacancies</h2><p>A company has zero or more postings, six today on average and potentially thousands over time. The primary search needs the name. Postings are independently filtered by city and pay and close independently of company edits. Reference the employer from each posting and embed only its identity and display name.</p>
+<h2>Work location as a vacancy attribute</h2><p>Each vacancy embeds one location object, including a hiring city for remote work. The main search filters on both fields. Users filter by city and mode but never fetch or edit this value separately. Embed the two fields together.</p>
+<h2>Candidate submits applications</h2><p>A candidate has zero or more applications, initially three on average. The recruiter needs the current name and skills with a shortlist. Candidates search their own history independently, and profile edits do not change submission stages. Reference the candidate and join only the visible page.</p>
+<h2>Vacancy receives applications</h2><p>A posting receives zero or more submissions, 25 on average, with a long tail. Candidate history needs job titles, but browsing a posting never needs its full queue. Recruiters filter submissions separately and update stages frequently. Reference the vacancy from each application.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>02</span></footer></section><section class="tight"><header><span>ASSIGNMENT 3　 /　 STEP 2</span><span>TOPIC 11</span></header><article><h1>Collection Relationship Diagram</h1><img src="CRD.svg"><p class="small">Figure 2. The physical model. Each reference stores one ObjectId on the many side. The candidate and vacancy form a unique pair inside applications.</p>
+<h2>Application leads to interviews</h2><p>Each application can have multiple interviews. Most have none. Shortlisted candidates usually have one or two, and a case may reopen. The status page needs only the current stage. Recruiters query appointments by time and reschedule them independently. Store each round separately with an application reference.</p>
+<h2>Candidate and vacancy form a many-to-many relationship</h2><p>The two sides meet in operations 2 and 3, which start from opposite directions. Both profiles and vacancies have independent searches and lifecycles. A candidate may apply to many roles and each role may attract many candidates. The association has its own date and stage, so use an application document with two references. A unique pair prevents duplicate submissions.</p>
+<h2>Candidate owns skill labels</h2><p>Shortlists read skills with the person. No independent skill catalogue exists, and a label changes only with a profile edit. Embed 1–12 distinct strings per candidate. A later requirement for shared translations or certification records would justify separate entities.</p>
+<aside>Only the name is duplicated across collections. The company record is authoritative. Each vacancy owns its location and counter. No parent stores a growing list of children.</aside></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>03</span></footer></section><section class="tight compact"><header><span>ASSIGNMENT 3　 /　 STEP 3</span><span>TOPIC 11</span></header><article><h1>Finalize each collection</h1><p>All listed fields, including nested fields, are required. Objects are closed. Dates are BSON dates in UTC. Examples use Extended JSON. Each collection has its standard unique _id index. The two business uniqueness constraints are implemented now. Other indexes are Endterm proposals.</p><h2>companies</h2><table><tr><th>Field</th><th>BSON type</th><th>Allowed values or limits</th></tr><tr><td>_id</td><td>objectId</td><td>Unique company identity</td></tr><tr><td>name</td><td>string</td><td>3–80 characters</td></tr><tr><td>sector</td><td>string</td><td>2–40 characters</td></tr><tr><td>createdAt</td><td>date</td><td>Registration instant</td></tr></table><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;},
+  &quot;name&quot;: &quot;Steppe Systems&quot;,
+  &quot;sector&quot;: &quot;Software&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2025-11-21T23:39:00.000Z&quot;}
+}</pre><p>Operations 9 and 11 resolve a company by _id. No further index is needed for these operations. New postings live separately, so adding a vacancy does not enlarge the master record.</p><h2>candidates</h2><table><tr><th>Field</th><th>BSON type</th><th>Allowed values or limits</th></tr><tr><td>_id</td><td>objectId</td><td>Unique candidate identity</td></tr><tr><td>name</td><td>string</td><td>3–80 characters</td></tr><tr><td>email</td><td>string</td><td>6–120, format below, unique</td></tr><tr><td>skills</td><td>array of string</td><td>1–12 unique labels, 1–32 characters each</td></tr><tr><td>joinedAt</td><td>date</td><td>Registration instant</td></tr></table><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;200000000000000000000001&quot;},
+  &quot;name&quot;: &quot;Aida Sapar&quot;,
+  &quot;email&quot;: &quot;aida.sapar@example.org&quot;,
+  &quot;skills&quot;: [&quot;SQL&quot;, &quot;Tableau&quot;, &quot;English&quot;],
+  &quot;joinedAt&quot;: {&quot;$date&quot;: &quot;2025-11-22T20:22:00.000Z&quot;}
+}</pre><p>Operations 3 and 4 use _id for profile lookup and identity checks. The unique {email:1} index protects identity at registration. Normalize case before a production write. The skills cap bounds profile size and application history stays separate.</p><pre>Email pattern    ^[^@ ]+@[^@ ]+[.][a-z]+$</pre></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>04</span></footer></section><section class="tight"><header><span>ASSIGNMENT 3　 /　 STEP 3</span><span>TOPIC 11</span></header><article><h1>Vacancy documents</h1><h2>vacancies</h2><table><tr><th>Field</th><th>BSON type</th><th>Allowed values or limits</th></tr><tr><td>_id</td><td>objectId</td><td>Unique vacancy identity</td></tr><tr><td>company</td><td>object</td><td>Exactly _id and name</td></tr><tr><td>company._id</td><td>objectId</td><td>Company reference</td></tr><tr><td>company.name</td><td>string</td><td>3–80 characters</td></tr><tr><td>title</td><td>string</td><td>3–90 characters</td></tr><tr><td>location</td><td>object</td><td>Exactly city and mode</td></tr><tr><td>location.city</td><td>string</td><td>2–50 characters</td></tr><tr><td>location.mode</td><td>string</td><td>remote, hybrid, onsite</td></tr><tr><td>monthlyKzt</td><td>int</td><td>85,000–5,000,000 inclusive</td></tr><tr><td>status</td><td>string</td><td>draft, open, closed</td></tr><tr><td>createdAt</td><td>date</td><td>Creation instant</td></tr><tr><td>views</td><td>int</td><td>0–2,000,000,000 inclusive</td></tr></table><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;company&quot;: {&quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;}, &quot;name&quot;: &quot;Steppe Systems&quot;},
+  &quot;title&quot;: &quot;Data Analyst&quot;,
+  &quot;location&quot;: {&quot;city&quot;: &quot;Astana&quot;, &quot;mode&quot;: &quot;hybrid&quot;},
+  &quot;monthlyKzt&quot;: 850000,
+  &quot;status&quot;: &quot;open&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2026-09-18T00:00:00.000Z&quot;},
+  &quot;views&quot;: 868
+}</pre><p>Operations 1, 2, 4 and 7–12 touch this collection. The pay interval is a product assumption for full-time monthly offers. A draft may be deleted only after confirming it has no submissions. No applications or view events accumulate inside a vacancy. Migrate the counter to long before it approaches its limit.</p><h2>Proposed access paths</h2><pre>1   {status:1,&quot;location.city&quot;:1,createdAt:-1,_id:-1}
+8   {status:1,monthlyKzt:-1,_id:1}
+10  {status:1,createdAt:1}
+11  {&quot;company._id&quot;:1}</pre><p>For operation 1, equality fixes the city and state before the ordered scan. Mode remains a residual filter. For operation 8, prefer status equality if the enum remains closed. Compare plans before adding a salary index. Use _id for individual reads, counters and deletion. The date index supports finding stale drafts before Q08.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>05</span></footer></section><section class="tight compact"><header><span>ASSIGNMENT 3　 /　 STEP 3</span><span>TOPIC 11</span></header><article><h1>Applications and interviews</h1><h2>applications</h2><table><tr><th>Field</th><th>BSON type</th><th>Allowed values or limits</th></tr><tr><td>_id</td><td>objectId</td><td>Unique submission identity</td></tr><tr><td>candidateId</td><td>objectId</td><td>Candidate reference</td></tr><tr><td>vacancyId</td><td>objectId</td><td>Vacancy reference</td></tr><tr><td>appliedAt</td><td>date</td><td>Submission instant</td></tr><tr><td>stage</td><td>string</td><td>submitted, review, interview, rejected, hired</td></tr></table><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;400000000000000000000001&quot;},
+  &quot;candidateId&quot;: {&quot;$oid&quot;: &quot;200000000000000000000001&quot;},
+  &quot;vacancyId&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;stage&quot;: &quot;interview&quot;,
+  &quot;appliedAt&quot;: {&quot;$date&quot;: &quot;2026-09-30T16:32:00.000Z&quot;}
+}</pre><p>Operations 2–6. The unique {candidateId:1,vacancyId:1} index enforces one application per pair. Use _id with a stage precondition for operation 5. Paginate history and review queues with the indexes below. Store the current stage only. A future audit trail belongs in a separate event collection.</p><pre>2   {candidateId:1,appliedAt:-1,_id:-1}
+3   {vacancyId:1,appliedAt:-1,_id:-1}</pre><h2>interviews</h2><table><tr><th>Field</th><th>BSON type</th><th>Allowed values or limits</th></tr><tr><td>_id</td><td>objectId</td><td>Unique round identity</td></tr><tr><td>applicationId</td><td>objectId</td><td>Application reference</td></tr><tr><td>startsAt</td><td>date</td><td>Scheduled start instant</td></tr><tr><td>minutes</td><td>int</td><td>15–180 inclusive</td></tr><tr><td>channel</td><td>string</td><td>video, office, phone</td></tr></table><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;500000000000000000000001&quot;},
+  &quot;applicationId&quot;: {&quot;$oid&quot;: &quot;400000000000000000000001&quot;},
+  &quot;startsAt&quot;: {&quot;$date&quot;: &quot;2026-10-04T09:00:00.000Z&quot;},
+  &quot;minutes&quot;: 45,
+  &quot;channel&quot;: &quot;phone&quot;
+}</pre><p>Operation 6. Plan {applicationId:1,startsAt:1} for prior rounds and {startsAt:1} for calendar windows if demand warrants it. Each round adds a document. This keeps rescheduling local even when a case spans several months.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>06</span></footer></section><section class="compact"><header><span>ASSIGNMENT 3　 /　 STEP 4</span><span>TOPIC 11</span></header><article><h1>Apply design patterns</h1><h2>Extended Reference for search cards</h2><p>Operation 1 runs about 12,000 times a day. The user needs the employer name beside every title. A bare reference would require a join or a second request for the page of employer identities. The rest of the company profile adds no value here.</p><h2>Before · identity only</h2><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;company&quot;: {&quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;}},
+  &quot;title&quot;: &quot;Data Analyst&quot;,
+  &quot;location&quot;: {&quot;city&quot;: &quot;Astana&quot;, &quot;mode&quot;: &quot;hybrid&quot;},
+  &quot;monthlyKzt&quot;: 850000,
+  &quot;status&quot;: &quot;open&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2026-09-18T00:00:00.000Z&quot;},
+  &quot;views&quot;: 868
+}</pre><h2>After · identity and display name</h2><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;company&quot;: {&quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;}, &quot;name&quot;: &quot;Steppe Systems&quot;},
+  &quot;title&quot;: &quot;Data Analyst&quot;,
+  &quot;location&quot;: {&quot;city&quot;: &quot;Astana&quot;, &quot;mode&quot;: &quot;hybrid&quot;},
+  &quot;monthlyKzt&quot;: 850000,
+  &quot;status&quot;: &quot;open&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2026-09-18T00:00:00.000Z&quot;},
+  &quot;views&quot;: 868
+}</pre><h2>Effect on the workload</h2><p>Search can filter, sort and project from vacancies alone. For two cards this removes up to two employer matches per request, or up to 24,000 matches per day. This is a logical comparison. A server-side join could also fit into one network request.</p>
+<h2>Consistency cost</h2><p>Every vacancy now stores an extra name. Operation 11 writes the master first, then refreshes all vacancies with that company ID. Partial failure may expose two names at once. Reconcile against the current master, retry the idempotent update and verify the copies. Serialize competing renames or add a version check. At one correction per month, the read benefit plausibly outweighs the copy maintenance.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>07</span></footer></section><section class="compact"><header><span>ASSIGNMENT 3　 /　 STEP 4</span><span>TOPIC 11</span></header><article><h1>Computed view totals</h1><p>A recruiter checks whether a vacancy has reached an audience before revising its title. Operation 12 needs a total. In an event-only design the portal must count all matching visits for each check. A popular role could have thousands of visits and few applications.</p><h2>Before · vacancy plus one of many event records</h2><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;company&quot;: {&quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;}, &quot;name&quot;: &quot;Steppe Systems&quot;},
+  &quot;title&quot;: &quot;Data Analyst&quot;,
+  &quot;location&quot;: {&quot;city&quot;: &quot;Astana&quot;, &quot;mode&quot;: &quot;hybrid&quot;},
+  &quot;monthlyKzt&quot;: 850000,
+  &quot;status&quot;: &quot;open&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2026-09-18T00:00:00.000Z&quot;}
+}</pre><pre>{
+  &quot;vacancyId&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;viewedAt&quot;: {&quot;$date&quot;: &quot;2026-09-30T10:20:00.000Z&quot;}
+}</pre><h2>After · running total in the vacancy</h2><pre>{
+  &quot;_id&quot;: {&quot;$oid&quot;: &quot;300000000000000000000001&quot;},
+  &quot;company&quot;: {&quot;_id&quot;: {&quot;$oid&quot;: &quot;100000000000000000000001&quot;}, &quot;name&quot;: &quot;Steppe Systems&quot;},
+  &quot;title&quot;: &quot;Data Analyst&quot;,
+  &quot;location&quot;: {&quot;city&quot;: &quot;Astana&quot;, &quot;mode&quot;: &quot;hybrid&quot;},
+  &quot;monthlyKzt&quot;: 850000,
+  &quot;status&quot;: &quot;open&quot;,
+  &quot;createdAt&quot;: {&quot;$date&quot;: &quot;2026-09-18T00:00:00.000Z&quot;},
+  &quot;views&quot;: 868
+}</pre><p>Operation 7 increments views on an open posting. Operation 12 can now read a single stored value, even after thousands of visits. The example represents 868 counted visits.</p><pre>db.vacancies.findOne({_id:ObjectId(&quot;300000000000000000000001&quot;)},
+  {_id:0,views:1})</pre><h2>Consistency cost</h2><p>Each detail event creates a write. Atomic increments avoid lost concurrent increments, but replaying a request can overcount. No raw event stream remains for deduplication, historical charts or exact reconstruction. This is suitable for approximate engagement only. If audited totals become necessary, retain events with unique IDs and compute reconciled daily totals.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>08</span></footer></section><section class="compact tight"><header><span>ASSIGNMENT 3　 /　 STEP 5</span><span>TOPIC 11</span></header><article><h1>Evaluate the model</h1><p>These are the exact three highest-ranked operations. The samples form one linked set and satisfy each filter. In the full dataset, newer matches can displace a sample from the first page.</p><h2>1　Candidate search</h2><pre>// Q01 (operation 1). Which open Astana jobs offer flexible work?
+printjson(db.vacancies.find({
+  status:&quot;open&quot;, &quot;location.city&quot;:&quot;Astana&quot;,
+  &quot;location.mode&quot;:{$in:[&quot;remote&quot;,&quot;hybrid&quot;]}
+},{_id:0,title:1,&quot;company.name&quot;:1,monthlyKzt:1})
+.sort({createdAt:-1,_id:-1}).limit(2).toArray());</pre><p>The sample analyst vacancy qualifies. Only the two newest cards are returned, with no join. The identity tie-breaker makes equal dates deterministic.</p><h2>2　Candidate history</h2><pre>// Q02 (operation 2). What are Aida&#x27;s two latest application stages by job?
+printjson(db.applications.aggregate([
+  {$match:{candidateId:ObjectId(&quot;200000000000000000000001&quot;)}},
+  {$sort:{appliedAt:-1,_id:-1}},{$limit:2},
+  {$lookup:{from:&quot;vacancies&quot;,localField:&quot;vacancyId&quot;,
+    foreignField:&quot;_id&quot;,as:&quot;job&quot;}},
+  {$unwind:&quot;$job&quot;},
+  {$project:{_id:0,title:&quot;$job.title&quot;,stage:1,employer:&quot;$job.company.name&quot;}}
+]).toArray());</pre><p>Aida’s application points to Steppe Systems. Look up only the two selected vacancies. Titles are live values, so the screen cannot reproduce a historical offer after an edit.</p><h2>3　Recruiter review</h2><pre>// Q03 (operation 3). Who is still in contention for the analyst job?
+printjson(db.applications.aggregate([
+  {$match:{vacancyId:ObjectId(&quot;300000000000000000000001&quot;),
+    $nor:[{stage:&quot;rejected&quot;},{stage:&quot;hired&quot;}]}},
+  {$sort:{appliedAt:-1,_id:-1}},{$limit:2},
+  {$lookup:{from:&quot;candidates&quot;,localField:&quot;candidateId&quot;,
+    foreignField:&quot;_id&quot;,as:&quot;person&quot;}},
+  {$unwind:&quot;$person&quot;},
+  {$project:{_id:0,name:&quot;$person.name&quot;,skills:&quot;$person.skills&quot;,stage:1}}
+]).toArray());</pre><p>The sample interview stage passes the exclusion filter. Join to candidates for current skills without copying email addresses. Missing parents would disappear at $unwind, so a separate integrity check is essential.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>09</span></footer></section><section class="tight"><header><span>ASSIGNMENT 3　 /　 STEP 5</span><span>TOPIC 11</span></header><article><h1>Critical evaluation</h1><h2>Chosen approach · a bit of both</h2><p>Each independently queried entity has a collection. Companies own their names, candidates own their skills, vacancies own their terms, applications own stage changes and interviews own scheduling. Location and skill values fit their parents. Only display names and engagement totals justify extra write work.</p>
+<p>A fully referenced model would make company corrections simpler but would put employer resolution on every search. Copying entire profiles into applications would accelerate the queue at the expense of stale skills and wider exposure of personal data. At the assumed volume, one selective join on the two secondary reads is a reasonable compromise.</p>
+<h2>Comparison with a relational design</h2><table><tr><th>Concern</th><th>Normalized relational model</th><th>Chosen document model</th></tr><tr><td>Search</td><td>Join vacancies to companies on a foreign key.</td><td>Read projected vacancy cards directly.</td></tr><tr><td>Skills</td><td>Join candidate, skill and mapping rows for a shared catalogue.</td><td>Read a bounded array. Spelling variants need application rules.</td></tr><tr><td>Applications</td><td>A unique pair and foreign keys protect the link.</td><td>A unique pair blocks duplicates. Parent existence needs separate checks.</td></tr><tr><td>Renames</td><td>Update the authoritative row once.</td><td>Update the master and refresh all copied names.</td></tr><tr><td>Concurrency</td><td>A transaction can coordinate a closure and submission.</td><td>A stage change is atomic. Cross-document invariants need coordination.</td></tr></table><h2>Where the design could fail</h2><p>For a small installation, indexed SQL joins may already meet all targets. The current tests establish correctness on synthetic records only. Compare p95 latency, examined keys, documents returned and rename costs at forecast scale before claiming a speed advantage. If hiring requires immutable offers or strict historical audit, add versioned terms and an event history.</p><p class="small">Method and terminology follow the supplied Assignment 3 brief and its reference to Yulia Genkina’s <a href="https://www.youtube.com/watch?v=3GHZd0zv170">MongoDB Data Modeling</a>. See also <a href="https://www.mongodb.com/docs/manual/data-modeling/">MongoDB Data Modeling</a>.</p><h2>AI usage and individual contributions</h2><p>OpenAI ChatGPT (Codex) drafted the reports, diagrams and code and ran the local tests. The AI-assisted review corrected the location model, separated interview reach from round volume and added an audit of stored data and indexes.</p><p><b>Individual record.</b> Askarova Zeinep, Abylay Opayev and Abylay Maksutov are listed as team members. No individual code changes, written revisions or test runs were documented for any of the three. The reported checks are automated runs. Presentation roles do not establish authorship.</p></article><footer><span>RBDNoSQL 2217　  /　  JOB PORTAL</span><span>10</span></footer></section></body>

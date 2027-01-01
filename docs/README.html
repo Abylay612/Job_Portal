@@ -1,0 +1,163 @@
+<!doctype html><meta charset="utf-8"><title>Job Portal · README</title><style>@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact}
+:root{--paper:#fff;--ink:#000;--secondary:#555;--rule:#c8c8c8;--tone:#f5f5f5;--sans:Inter,Arial,sans-serif;--mono:"Liberation Mono",monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:10.6pt/1.42 var(--sans);letter-spacing:-.012em;font-variant-numeric:tabular-nums}
+section{width:210mm;height:297mm;position:relative;break-after:page;padding:13mm 17mm 16mm}
+header,footer,.meta{display:flex;align-items:baseline;justify-content:space-between;letter-spacing:.13em;text-transform:uppercase;color:var(--secondary);font-size:8.1pt;font-weight:700}
+header{padding-bottom:9px;border-bottom:1.4px solid black;margin-bottom:22px}
+header span:first-child,footer span:last-child{color:black}
+footer{position:absolute;bottom:10mm;left:17mm;right:17mm;border-top:1px solid var(--rule);padding-top:8px}
+footer span:last-child{font-size:9.3pt;letter-spacing:.03em}
+h1,h2,h3{color:black;font-weight:700;text-wrap:balance;break-after:avoid}
+h1{font-size:23pt;line-height:1.1;letter-spacing:-.039em;margin:0 0 16px}
+h2{font-size:14pt;line-height:1.16;letter-spacing:-.035em;margin:18px 0 6px}
+h3{font-size:11pt;letter-spacing:-.01em}
+p{margin:7px 0 11px}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#888}
+table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:9.8pt;line-height:1.3;border-top:1.4px solid black;border-bottom:1px solid #777}
+td,th{text-align:left;vertical-align:top;padding:6px 7px}
+th{font-size:.97em;letter-spacing:-.015em;background:#eee;border-bottom:1px solid #888}
+td{border-bottom:1px solid #d2d2d2}
+tr:last-child td{border:0}
+td:first-child{font-weight:600}
+pre,code{font-family:var(--mono);letter-spacing:0}
+pre{font-size:9.7pt;line-height:1.29;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0;padding:11px 13px;background:var(--tone);border-left:1.5px solid black}
+img{display:block;width:100%;margin:11px auto}
+small,.small{font-size:9.25pt;color:#484848;line-height:1.36}
+aside{padding:12px 0;border-block:1px solid #aaa;margin:14px 0}
+aside b{margin-right:7px}
+.tight{font-size:10.15pt;line-height:1.37}
+.tight td{padding:4.5px 6px}
+.tight p{margin:6px 0}
+.tight img{width:94%}
+.compact pre{font-size:9.45pt;line-height:1.25;margin:8px 0}
+.compact h2{margin-top:14px}
+.cover{padding-top:13mm}
+.cover header{margin:0}
+.cover .intro{position:absolute;top:67mm;left:17mm;right:17mm}
+.cover h1{font-size:66pt;line-height:1.01;letter-spacing:-.052em;margin:6mm 0 5mm}
+.cover h2{font-weight:400;font-size:22pt;line-height:1.2;max-width:150mm;margin:0;letter-spacing:-.04em}
+.cover .authors{position:absolute;bottom:36mm;left:17mm;right:17mm}
+.authors .meta{padding-bottom:11px;border-bottom:1.3px solid black}
+.authors p{display:grid;grid-template-columns:44% 22% 34%;margin:0;padding:12px 0;font-size:11.2pt;border-bottom:1px solid var(--rule);align-items:baseline}
+.authors strong{letter-spacing:-.02em}
+.authors a,.authors span{font-size:10.2pt;color:#444}
+.authors a{text-align:right;text-decoration:none}
+.a3 section:nth-child(2) table:first-of-type :is(th,td):not(:first-child){text-align:right}
+.a3 section:nth-child(2) :is(td,th){padding:3.7px 5px}
+.a3 section:nth-child(2) table:last-of-type :is(td,th):nth-child(4){text-align:right;white-space:nowrap;padding-right:12px}
+.a3 section:nth-child(2) table:last-of-type td:first-child{color:#666}
+.mid section:nth-child(6) table td:nth-child(2){text-align:right;padding-right:15px}
+.mid section:nth-child(6) tr:last-child{border-top:1.5px solid #444;font-weight:700}
+.mid section:nth-child(4) img{width:95%}
+.query h2{font-size:13.1pt;margin:24px 0 8px}
+.query pre{font-size:10.2pt;line-height:1.3;margin-bottom:0;border:0;border-top:1px solid #222;padding:14px}
+.query img{margin:0 auto 10px}
+.query p{font-size:10.6pt;margin:0 0 14px}
+.query p+h2{margin-top:26px;padding-top:18px;border-top:1px solid #bbb}
+@media screen{body{background:#e8e8e8}section{margin:20px auto;background:white}}
+.query pre{line-height:1.39;font-size:10.45pt}
+.query h2{margin:25px 0 12px}
+.query p+h2{margin-top:32px;padding-top:22px}
+.query p{margin:13px 0 15px}
+.mid .query:nth-child(9) pre,.mid .query:nth-child(10) pre{font-size:11pt;padding:20px 16px;line-height:1.48}
+.mid .query:nth-child(9) p+h2,.mid .query:nth-child(10) p+h2{margin-top:40px;padding-top:32px}
+.a3 section:nth-child(11) td,.mid section:nth-child(2) td{padding:8px}
+.mid section:nth-child(5) pre{font-size:9.8pt;line-height:1.32}
+
+.guide h1{font-size:22pt}
+.guide col{width:auto!important}
+.guide table{font-size:9.5pt;line-height:1.3}
+.guide :is(th,td){padding:5px 6px}
+.guide td:first-child{font-weight:700}
+.guide .defense th:nth-child(3){min-width:98px}
+.guide .audit td:first-child{width:24%}
+.guide ul{padding-left:18px}
+.guide li{margin-bottom:8px}
+.guide .student p strong:first-child{display:block;margin:13px 0 3px}
+.guide .student p{margin-bottom:9px}
+.guide .student li{margin:0 0 19px}
+.guide pre{font-size:9.4pt;line-height:1.42}
+.guide .check ul,.guide .student ul{list-style:none;padding:0}
+.guide .check li{padding:11px 0;margin:0;display:flex;border-bottom:1px solid #ccc;gap:10px}
+.guide input{accent-color:black;flex-shrink:0;appearance:none;border:1px solid #444;width:13px;height:13px}
+.guide input:checked{background:#111;box-shadow:inset 0 0 0 2px white}
+.guide .readme{font-size:11.2pt;line-height:1.48}
+.guide .readme pre{font-size:9.8pt;line-height:1.48;padding:14px}
+.guide .readme h2{margin-top:25px}
+.guide .readme p{margin-bottom:16px}
+.guide .dense.audit table{font-size:9.1pt}
+.guide .dense.audit h2{margin-top:14px}
+.guide .dense{font-size:10pt;line-height:1.35}
+.guide .dense table{font-size:9.25pt}
+.guide .dense :is(td,th){padding:4px 5px}
+.guide .dense li{margin-bottom:5px}
+.guide .introguide p:nth-of-type(1){font-size:12pt;line-height:1.42}
+.guide .introguide td:first-child{width:40%}
+.guide .contributions td:nth-child(2){width:24%}
+.guide .contributions td:first-child{width:25%}
+</style><body class="guide"><section class="readme introguide"><header><span>Job Portal　 /　 README</span><span>Topic 11</span></header><article><h1 id="job-portal-topic-11">Job Portal · Topic 11</h1><p>Advanced Databases (NoSQL), RBDNoSQL 2217. Five collections support job search, applications, recruiter review and scheduling. This repository contains a database prototype and CLI demonstration. No web server is needed.</p><h2 id="team">Team</h2><table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Team member</th>
+<th>Group</th>
+<th>GitHub</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Askarova Zeinep</td>
+<td>SE-2534</td>
+<td><a href="https://github.com/zeynepaskar">zeynepaskar</a></td>
+</tr>
+<tr class="even">
+<td>Abylay Opayev</td>
+<td>SE-2534</td>
+<td><a href="https://github.com/devsome187">devsome187</a></td>
+</tr>
+<tr class="odd">
+<td>Abylay Maksutov</td>
+<td>SE-2508</td>
+<td><a href="https://github.com/Abylay612">Abylay612</a></td>
+</tr>
+</tbody>
+</table><h2 id="prerequisites">1. Prerequisites</h2><p>Use a dedicated local MongoDB Community Server 8.0.x or newer instance. Tested with server 8.0.12, mongosh 2.5.6, MongoDB Database Tools 100.12.2 (mongoimport), Node.js 24.24.0, npm 11.21.3 and the official mongodb 6.21.0 driver. Use Bash 5.x on Linux or WSL. The lockfile pins npm dependencies. No Python or browser is needed to rebuild the database.</p><p>From the extracted job-portal directory, check the tools on PATH.</p><pre class="text"><code>mongod --version
+mongosh --version
+mongoimport --version
+node --version
+npm --version
+bash --version</code></pre><p>If no server is running, start one in a separate terminal. Keep the terminal open. Use a new, dedicated directory outside the repository.</p><pre class="text"><code>mkdir -p "$HOME/job-portal-db"
+mongod --dbpath "$HOME/job-portal-db" --bind_ip 127.0.0.1 --port 27017</code></pre></article><footer><span>RBDNoSQL 2217　 /　 Project documentation</span><span>01</span></footer></section><section class="readme "><header><span>Job Portal　 /　 README</span><span>Topic 11</span></header><article><h1 id="build-once-on-an-empty-database">2. Build once on an empty database</h1><p>Run from the project root. The example points to a local, unauthenticated teaching instance. Only source a trusted local .env. Keep the database name job_portal in the URI. Never commit a private .env or paste credentials into a report.</p><pre class="text"><code>npm ci --no-fund --no-audit
+cp .env.example .env
+source .env
+mongosh "$MONGODB_URI" --quiet --eval 'print(db.getName(), db.version())'
+bash tools/build.sh</code></pre><p>The build refuses to create collections in a nonempty job_portal. The following is the expanded equivalent. Use it <strong>instead of</strong> the last command if demonstrating each phase.</p><pre class="text"><code>source .env
+node data/generate.js
+mongosh "$MONGODB_URI" --quiet --file schema/create_collections.js
+mongosh "$MONGODB_URI" --quiet --file schema/reject.js
+mongoimport --uri "$MONGODB_URI" --db job_portal --collection companies --file data/companies.json --jsonArray --stopOnError
+mongosh "$MONGODB_URI" --quiet --file data/load.js
+mongosh "$MONGODB_URI" --quiet --file data/verify.js
+mongosh "$MONGODB_URI" --quiet --file data/check.js
+mongosh "$MONGODB_URI" --quiet --file tools/audit-seed.js</code></pre><p>Error 121 for duplicate skills is intentional and caught. The build imports 24 companies and calls insertMany for 400 candidates, 180 vacancies, 1,800 applications and 424 interviews. Generator seed 2217 fixes identifiers, dates and distributions. The verification script checks four parent paths and copied names. The baseline check compares every loaded document against the generated Extended JSON in ID order, ignoring object field order. Do not run the baseline comparison after mutations.</p></article><footer><span>RBDNoSQL 2217　 /　 Project documentation</span><span>02</span></footer></section><section class="readme "><header><span>Job Portal　 /　 README</span><span>Topic 11</span></header><article><h1 id="baseline-checks-and-modeling-assumptions">Baseline checks and modeling assumptions</h1><p>The ERD has five entities. In the CRD, vacancies.location is the required object {city, mode}. It has no collection or reference. The baseline audit checks every stored record against the installed validators, all five _id indexes, the two business indexes and the chronology of submissions and interviews. Search and calendar indexes remain proposals for the Endterm.</p><p>The capacity scenario estimates 20% interview reach and 1.25 rounds per qualifying application. This implies 25 appointments per 100 applications. Seed 2217 instead produces 338 distinct participating applications out of 1,800 (18.78%) and 424 appointments (23.56 per 100). Of the 338, 252 have one round and 86 have two. These figures describe the initial dataset. Q05 adds two follow-ups to an existing case. The generator favors matched profiles and older postings have terminal outcomes. Neither the ratios nor dates are labor-market measurements.</p><p>Optional rejection tests on a disposable fresh database check eleven invalid updates plus duplicate candidate email and candidate–vacancy pairs.</p><pre class="text"><code>source .env
+mongosh "$MONGODB_URI" --quiet --file tools/negative-tests.js</code></pre><img src="midterm/Final_CRD.svg" style="width:95%;margin-top:24px"></article><footer><span>RBDNoSQL 2217　 /　 Project documentation</span><span>03</span></footer></section><section class="readme "><header><span>Job Portal　 /　 README</span><span>Topic 11</span></header><article><h1 id="run-the-ten-files-and-driver">3. Run the ten files and driver</h1><pre class="text"><code>bash tools/demo.sh</code></pre><p>The following commands expand the demo script. Choose either method and run it once per clean build.</p><pre class="text"><code>source .env
+for file in queries/midterm/q*.js; do
+  mongosh "$MONGODB_URI" --quiet --file "$file" || break
+done
+npm start
+mongosh "$MONGODB_URI" --quiet --file data/verify.js</code></pre><p>Each file uses a known fixture and does not require an earlier query to create its inputs. Q04 and Q05 use fixed IDs, so repeated inserts fail with a duplicate key. Q06 and Q08 no longer match after their first success. Q07 and the driver increment the counter on every run. Q09 refreshes all copies and changes subsequent search results. After the full run expect 179 vacancies, 1,801 applications and 426 interviews. Counts for companies and candidates are unchanged.</p><h2 id="rehearse-the-defense">4. Rehearse the defense</h2><p>Only on a disposable local teaching database, the following command <strong>deletes the entire local job_portal database</strong> and recreates it. It refuses any URI other than the local example. This is optional for the first build. Inspect tools/reset-local.sh before use.</p><pre class="text"><code>bash tools/reset-local.sh DROP_LOCAL_JOB_PORTAL
+source .env
+mongosh "$MONGODB_URI" --quiet --file queries/midterm/q01_search.js
+mongosh "$MONGODB_URI" --quiet --file queries/midterm/q06_stage.js
+mongosh "$MONGODB_URI" --quiet --file queries/midterm/q06_stage.js</code></pre><p>Expect two cards, then one modified record, then zero matches. Reset before a new full demonstration. On failure check the URI suffix and PATH. If the import was interrupted, inspect the error first, then reset only a disposable database. A numeric validation failure calls for checking the integer type. Dates and references must be parsed with EJSON.parse or mongoimport.</p></article><footer><span>RBDNoSQL 2217　 /　 Project documentation</span><span>04</span></footer></section><section class="readme "><header><span>Job Portal　 /　 README</span><span>Topic 11</span></header><article><h1 id="project-map">5. Project map</h1><ul>
+<li><strong>docs/a3</strong> contains the report, ERD and CRD. data/samples contains one linked document per collection.</li>
+<li><strong>docs/midterm</strong> contains the report, final CRD, UML diagrams, six slides, live console captures and execution log.</li>
+<li><strong>schema</strong> contains the strict validators, two unique indexes and rejection test. data contains the generator, loaders and verification.</li>
+<li><strong>queries/midterm</strong> contains ten independent mongosh files. app/index.js repeats Q01 and Q07 through the Node.js driver.</li>
+<li><strong>CHANGELOG.md</strong> records the revision. CONTRIBUTIONS.md separates recorded work from proposed review tasks. DEFENSE.md covers timing, individual questions and live edits. AUDIT.md maps the grading criteria and outstanding actions.</li>
+</ul><p>The reports and slides include editable HTML. The optional guide builder tools/guide.py also requires Pandoc and Beautiful Soup 4 (beautifulsoup4). Retain adjacent SVG and evidence files, edit the HTML, then print in Chromium with CSS page size, background graphics on and browser headers off. For source regeneration edit tools/reports.py first, since running it overwrites report HTML and PDFs. Optional tools/diagrams.py regenerates SVG files. Document generation and tools/evidence.py use Python 3.12 with Playwright and Chromium (set CHROMIUM to its executable). For new captures, start on a fresh database and run <code>source .env &amp;&amp; export MONGODB_URI &amp;&amp; python tools/evidence.py</code> instead of the ordinary query loop. The console serializes live results to compact JSON. Do not present someone else’s run as your own.</p><h2 id="github-handoff">6. GitHub handoff</h2><p>Use a private team repository. Confirm the mixed-group filename convention and record student revisions, review git status, then publish to your own empty GitHub repository. Do not upload node_modules, .env or database files. Grant the instructor read access and check the link before uploading both required PDFs and the repository link to the LMS at their respective deadlines.</p><p>The <a href="README.pdf">print edition of this README</a> and the <a href="Defense_and_Audit.pdf">defense workbook</a> use the shared print stylesheet. The browser edition is available in <a href="README.html">docs/README.html</a>. The ten grayscale figures retain the dimensions of the original console captures. The unchanged originals are in <a href="midterm/evidence/Original_Captures.zip">Original_Captures.zip</a>.</p></article><footer><span>RBDNoSQL 2217　 /　 Project documentation</span><span>05</span></footer></section></body>

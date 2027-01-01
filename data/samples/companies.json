@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "100000000000000000000001"
+  },
+  "name": "Steppe Systems",
+  "sector": "Software",
+  "createdAt": {
+    "$date": "2025-11-21T23:39:00.000Z"
+  }
+}

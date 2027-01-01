@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "200000000000000000000001"
+  },
+  "name": "Aida Sapar",
+  "email": "aida.sapar@example.org",
+  "skills": [
+    "SQL",
+    "Tableau",
+    "English"
+  ],
+  "joinedAt": {
+    "$date": "2025-11-22T20:22:00.000Z"
+  }
+}

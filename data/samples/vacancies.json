@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "300000000000000000000001"
+  },
+  "company": {
+    "_id": {
+      "$oid": "100000000000000000000001"
+    },
+    "name": "Steppe Systems"
+  },
+  "title": "Data Analyst",
+  "location": {
+    "city": "Astana",
+    "mode": "hybrid"
+  },
+  "monthlyKzt": 850000,
+  "status": "open",
+  "createdAt": {
+    "$date": "2026-09-18T00:00:00.000Z"
+  },
+  "views": 868
+}

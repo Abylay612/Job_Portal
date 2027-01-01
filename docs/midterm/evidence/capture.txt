@@ -1,0 +1,101 @@
+about to fork child process, waiting until server is ready for connections.
+forked process: 14
+child process started successfully, parent exiting
+8.0.12
+companies 24
+candidates 400
+vacancies 180
+applications 1800
+interviews 424
+Five collections created with two uniqueness constraints.
+121 Document failed validation uniqueItems
+2027-01-01T09:37:28.268+0000	connected to: mongodb://127.0.0.1:27017/job_portal
+2027-01-01T09:37:28.286+0000	24 document(s) imported successfully. 0 document(s) failed to import.
+candidates 400
+vacancies 180
+applications 1800
+interviews 424
+vacancies company._id orphans 0
+applications candidateId orphans 0
+applications vacancyId orphans 0
+interviews applicationId orphans 0
+Company names consistent
+companies 24 match
+vacancies 180 match
+candidates 400 match
+applications 1800 match
+interviews 424 match
+companies 24 valid, mean BSON bytes 87.08 indexes _id_
+candidates 400 valid, mean BSON bytes 152.44 indexes _id_,email_1
+vacancies 180 valid, mean BSON bytes 217.49 indexes _id_
+applications 1800 valid, mean BSON bytes 108.78 indexes _id_,candidateId_1_vacancyId_1
+interviews 424 valid, mean BSON bytes 99.29 indexes _id_
+Applications with interviews 338 of 1800 (18.78%)
+One round 252 two rounds 86 rounds per 100 applications 23.56
+Baseline audit passed
+q01_search.js [{"company":{"name":"Steppe Learning"},"title":"QA Engineer","monthlyKzt":550000},{"company":{"name":"Steppe Systems"},"title":"Cloud Engineer","monthlyKzt":1050000}]
+true
+
+q02_history.js [{"stage":"interview","title":"Data Analyst","employer":"Steppe Systems"},{"stage":"submitted","title":"Data Analyst","employer":"Steppe Ledger"}]
+true
+
+q03_review.js [{"stage":"review","name":"Aruzhan Sapar","skills":["Figma","Research","Agile"]},{"stage":"interview","name":"Zhan Duman","skills":["SQL","Tableau","Python"]}]
+true
+
+q04_apply.js {"acknowledged":true,"insertedId":"410000000000000000000001"}
+true
+
+q05_schedule.js {"acknowledged":true,"insertedIds":{"0":"510000000000000000000021","1":"510000000000000000000023"}}
+true
+
+q06_stage.js {"acknowledged":true,"insertedId":null,"matchedCount":1,"modifiedCount":1,"upsertedCount":0}
+true
+
+q07_views.js {"acknowledged":true,"insertedId":null,"matchedCount":1,"modifiedCount":1,"upsertedCount":0}
+true
+
+q08_cleanup.js {"acknowledged":true,"deletedCount":1}
+true
+
+q09_rename.js {"master":1,"refreshed":42}
+true
+
+q10_salary.js [{"title":"Backend Developer","location":{"mode":"hybrid"},"monthlyKzt":950000},{"title":"QA Engineer","location":{"mode":"remote"},"monthlyKzt":950000}]
+true
+
+vacancies company._id orphans 0
+applications candidateId orphans 0
+applications vacancyId orphans 0
+interviews applicationId orphans 0
+Company names consistent
+{
+  acknowledged: true,
+  insertedId: ObjectId('500000000000000000000001')
+}
+[
+  {
+    company: {
+      name: 'Steppe Systems'
+    },
+    title: 'Data Analyst',
+    monthlyKzt: 850000
+  }
+]
+[
+  {
+    stage: 'interview',
+    title: 'Data Analyst',
+    employer: 'Steppe Systems'
+  }
+]
+[
+  {
+    stage: 'interview',
+    name: 'Aida Sapar',
+    skills: [
+      'SQL',
+      'Tableau',
+      'English'
+    ]
+  }
+]

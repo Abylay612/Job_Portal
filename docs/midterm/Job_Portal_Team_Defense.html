@@ -1,0 +1,34 @@
+<!doctype html><meta charset="utf-8"><title>Job Portal | Midterm Project</title><style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact}
+body{margin:0;font:25px/1.35 Inter,Arial,sans-serif;letter-spacing:-.018em;color:#000;background:white}
+section{width:1280px;height:720px;background:white;break-after:page;padding:36px 66px 48px;position:relative}
+header,footer,.eyebrow{font-size:15px;line-height:1.2;text-transform:uppercase;letter-spacing:.12em;color:#545454;font-weight:700;display:flex;justify-content:space-between}
+header{border-bottom:2px solid black;padding-bottom:13px}
+header span:first-child,footer span:last-child{color:black}
+footer{position:absolute;left:66px;right:66px;bottom:24px;border-top:1px solid #aaa;padding-top:11px}
+h1,h2,h3{letter-spacing:-.039em;line-height:1.06;margin:0}
+h1{font-size:118px;margin:12px 0 25px;letter-spacing:-.052em}
+h2{font-size:56px;margin:35px 0 26px}
+h3{font-size:33px;margin:0 0 13px}
+p{margin:0}
+.eyebrow{margin-top:86px;justify-content:flex-start}
+.lead{font-size:30px;line-height:1.35}
+.byline{position:absolute;bottom:110px;left:66px;right:66px;padding-top:22px;display:flex;justify-content:space-between;border-top:1px solid #111}
+a{text-decoration:none;color:black;font-weight:bold;font-size:23px;line-height:1.3}
+a span,a b{color:#555;font-weight:400;font-size:19px}
+.split{display:grid;grid-template-columns:35% 1fr;gap:47px;margin-top:52px;align-items:start}
+strong{display:block;letter-spacing:-.052em;font-size:103px;line-height:1;margin:0 0 20px;font-variant-numeric:tabular-nums}
+.split p{font-size:24px;color:#383838;max-width:345px}
+table{border-collapse:collapse;width:100%;border-top:2px solid black;font-size:23px;line-height:1.33}
+td{vertical-align:top;padding:16px 0;border-bottom:1px solid #bbb}
+td:first-child{width:27%;font-weight:bold;letter-spacing:-.03em;padding-right:17px}
+.figure h2{font-size:44px;margin:24px 0 17px}
+.figure img{display:block;margin:0 auto;height:481px;max-width:100%;object-fit:contain}
+.demo{display:grid;grid-template-columns:1fr 1fr;column-gap:70px;margin-top:56px}
+.demo div{border-top:2px solid black;padding-top:23px}
+.demo p{font-size:24px;line-height:1.39;margin-top:21px}
+.demo h3{height:82px;font-size:32px;letter-spacing:-.04em}
+code{display:block;font:21px/1.45 "Liberation Mono",monospace;letter-spacing:0;padding:18px 15px;background:#f1f1f1;overflow-wrap:anywhere}
+@media screen{body{background:#ddd}section{margin:26px auto}}
+</style><body><section class=""><header><span>Advanced Databases (NoSQL)</span><span>RBDNoSQL 2217</span></header><div class="eyebrow">Topic 11　 /　 Midterm Project</div><h1>Job Portal</h1><div class="lead"><p>Candidates can find a job and follow their application.<br/>Recruiters can review candidates and schedule interviews.</p></div><div class="byline"><a href="https://github.com/zeynepaskar">Askarova Zeinep<br/><span>SE-2534</span><br/><b>@zeynepaskar</b></a><a href="https://github.com/devsome187">Abylay Opayev<br/><span>SE-2534</span><br/><b>@devsome187</b></a><a href="https://github.com/Abylay612">Abylay Maksutov<br/><span>SE-2508</span><br/><b>@Abylay612</b></a></div><footer><span>Topic 11　 /　 Midterm Project</span><span>01　 /　 06</span></footer></section><section class=""><header><span>Job Portal</span><span>RBDNoSQL 2217</span></header><h2>Search drives the database design</h2><div class="split"><div><strong>12,000</strong><p>Estimated daily searches</p><br><p>The pilot assumes 1,500 daily visitors and eight searches per visitor.</p></div><table><tr><td>Node.js client</td><td>The Node.js driver projects only the title, employer name and monthly pay for each search result.</td></tr><tr><td>MongoDB 8.0</td><td>Storing the employer name in each vacancy saves a join on 12,000 daily searches. The model assumes one rename a month.</td></tr><tr><td>Data checks</td><td>Five validators check document structure. A unique candidate and vacancy pair prevents repeat applications.</td></tr></table></div><footer><span>Topic 11　 /　 Midterm Project</span><span>02　 /　 06</span></footer></section><section class="figure"><header><span>Job Portal</span><span>RBDNoSQL 2217</span></header><h2>How applications connect candidates and vacancies</h2><img src="Final_CRD.svg"/><footer><span>Topic 11　 /　 Midterm Project</span><span>03　 /　 06</span></footer></section><section class="figure"><header><span>Job Portal</span><span>RBDNoSQL 2217</span></header><h2>One query returns the newest matching jobs</h2><img src="Sequence.svg"/><footer><span>Topic 11　 /　 Midterm Project</span><span>04　 /　 06</span></footer></section><section class=""><header><span>Job Portal</span><span>RBDNoSQL 2217</span></header><h2>What the database checks showed</h2><div class="split"><div><strong>2,828</strong><p>synthetic documents matched the seed after a clean rebuild.</p></div><table><tr><td>Interviews</td><td>338 of 1,800 applications reached an interview. A second round for 86 of them brought the total to 424.</td></tr><tr><td>References</td><td>All four reference checks found zero missing parents. The validator rejected duplicate skills with error 121.</td></tr><tr><td>Employer rename</td><td>One name change required 42 vacancy updates. The final check found no stale names.</td></tr></table></div><footer><span>Topic 11　 /　 Midterm Project</span><span>05　 /　 06</span></footer></section><section class=""><header><span>Job Portal</span><span>RBDNoSQL 2217</span></header><h2>Live demonstration</h2><div class="demo"><div><h3>Q01   Which flexible jobs are open in Astana?</h3><code>mongosh "$MONGODB_URI" --quiet --file queries/midterm/q01_search.js</code><p>The query returns the newest two matches from one collection. The vacancy supplies the employer name.</p></div><div><h3>Q06   Can the recruiter start a review?</h3><code>mongosh "$MONGODB_URI" --quiet --file queries/midterm/q06_stage.js</code><p>The first update changes one submission to review. A second attempt matches zero records because the filter checks the previous stage.</p></div></div><footer><span>Topic 11　 /　 Midterm Project</span><span>06　 /　 06</span></footer></section></body>
