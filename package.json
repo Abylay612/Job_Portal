@@ -1,0 +1,1 @@
+{"name":"job-portal","version":"1.0.0","private":true,"scripts":{"generate":"node data/generate.js","start":"node --env-file=.env app/index.js"},"dependencies":{"mongodb":"6.21.0"}}
